@@ -13,122 +13,122 @@ Style: Main,Arial,40,&H00FFFFFF,&H000000FF,&H00101010,&H80000000,0,0,0,0,100,100
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
-Dialogue: 0,0:00:00.15,0:00:03.06,Main,,0,0,0,,Twenty-seven residents in 1908.
-Dialogue: 0,0:00:03.06,0:00:04.93,Main,,0,0,0,,Twelve thousand now.
-Dialogue: 0,0:00:04.93,0:00:11.32,Main,,0,0,0,,This is Iowa Colony, Texas — a town on State Highway 288, twenty-two
-Dialogue: 0,0:00:11.32,0:00:14.32,Main,,0,0,0,,miles south of downtown Houston.
-Dialogue: 0,0:00:14.32,0:00:19.29,Main,,0,0,0,,And this is the story of how it kept building itself.
-Dialogue: 0,0:00:19.59,0:00:25.71,Main,,0,0,0,,It was founded in 1908 by the Emigration Land Company of Des Moines,
-Dialogue: 0,0:00:25.71,0:00:26.71,Main,,0,0,0,,Iowa.
-Dialogue: 0,0:00:26.71,0:00:32.02,Main,,0,0,0,,Iowans naming a Texas settlement after the state they left.
-Dialogue: 0,0:00:32.02,0:00:34.63,Main,,0,0,0,,A post office opened in 1919.
-Dialogue: 0,0:00:34.63,0:00:36.97,Main,,0,0,0,,Rice farming came in 1920.
-Dialogue: 0,0:00:36.97,0:00:39.58,Main,,0,0,0,,Then almost nothing happened.
-Dialogue: 0,0:00:39.58,0:00:45.79,Main,,0,0,0,,The town never got its own railroad — residents used the line through
-Dialogue: 0,0:00:45.79,0:00:47.05,Main,,0,0,0,,nearby Manvel.
-Dialogue: 0,0:00:47.05,0:00:52.99,Main,,0,0,0,,The population grew to twenty-seven, and stayed there, essentially
-Dialogue: 0,0:00:52.99,0:00:55.78,Main,,0,0,0,,unchanged, until the mid-1960s.
-Dialogue: 0,0:00:55.78,0:00:58.57,Main,,0,0,0,,The post office closed by 1961.
-Dialogue: 0,0:00:58.57,0:01:04.78,Main,,0,0,0,,This photograph, from November 2nd, 1938, captures it better than any
-Dialogue: 0,0:01:04.78,0:01:10.99,Main,,0,0,0,,census could — a Climax-Molybdenum drill collar with a rough neck and
-Dialogue: 0,0:01:10.99,0:01:17.38,Main,,0,0,0,,fish-tail bit, shot in Iowa Colony by Robert Yarnall Richie, now in the
-Dialogue: 0,0:01:17.38,0:01:21.48,Main,,0,0,0,,DeGolyer Library at Southern Methodist University.
-Dialogue: 0,0:01:21.63,0:01:27.57,Main,,0,0,0,,In the 1960s the settlement began to grow vigorously as part of the
-Dialogue: 0,0:01:27.57,0:01:29.44,Main,,0,0,0,,greater Houston area.
-Dialogue: 0,0:01:29.44,0:01:31.57,Main,,0,0,0,,It incorporated in 1972.
-Dialogue: 0,0:01:31.57,0:01:34.85,Main,,0,0,0,,The 2010 Census counted 1,170 people.
-Dialogue: 0,0:01:34.85,0:01:36.89,Main,,0,0,0,,Then it crossed a line.
-Dialogue: 0,0:01:36.89,0:01:43.19,Main,,0,0,0,,In 2020, Iowa Colony passed the 5,000-person threshold required to seek
-Dialogue: 0,0:01:43.19,0:01:49.48,Main,,0,0,0,,home rule status, and voters approved the Home Rule Charter on November
-Dialogue: 0,0:01:49.48,0:01:50.48,Main,,0,0,0,,3rd, 2020.
-Dialogue: 0,0:01:50.48,0:01:56.87,Main,,0,0,0,,The city runs in the council-manager form of government — a city manager
-Dialogue: 0,0:01:56.87,0:02:01.40,Main,,0,0,0,,handling daily operations under an elected council.
-Dialogue: 0,0:02:01.40,0:02:05.74,Main,,0,0,0,,It's a small operation in the most literal sense:
-Dialogue: 0,0:02:05.74,0:02:12.13,Main,,0,0,0,,the city hall, community center, and municipal court share one building,
-Dialogue: 0,0:02:12.13,0:02:15.59,Main,,0,0,0,,right next door to the fire department.
-Dialogue: 0,0:02:15.59,0:02:18.16,Main,,0,0,0,,And there was the speed trap.
-Dialogue: 0,0:02:18.16,0:02:23.84,Main,,0,0,0,,In the early 1990s Iowa Colony gained notoriety as a major one —
-Dialogue: 0,0:02:23.84,0:02:29.96,Main,,0,0,0,,significant enough that the Houston Chronicle ran "Iowa Colony fights
-Dialogue: 0,0:02:29.96,0:02:33.51,Main,,0,0,0,,image as speed trap" on April 7th, 1991.
-Dialogue: 0,0:02:33.51,0:02:35.46,Main,,0,0,0,,The episode had teeth.
-Dialogue: 0,0:02:35.46,0:02:40.96,Main,,0,0,0,,It was an inspiration for a Texas statute limiting the profits
-Dialogue: 0,0:02:40.96,0:02:44.77,Main,,0,0,0,,municipalities could make from speed traps.
-Dialogue: 0,0:02:44.96,0:02:52.46,Main,,0,0,0,,Here the story turns, because the town that grew isn't the town that
-Dialogue: 0,0:02:52.46,0:02:53.46,Main,,0,0,0,,was.
-Dialogue: 0,0:02:53.46,0:02:57.54,Main,,0,0,0,,The 2020 Census counted 8,154 people.
-Dialogue: 0,0:02:57.54,0:03:04.49,Main,,0,0,0,,The latest American Community Survey five-year release puts the
-Dialogue: 0,0:03:04.49,0:03:06.81,Main,,0,0,0,,population at 12,891.
-Dialogue: 0,0:03:06.81,0:03:11.22,Main,,0,0,0,,But the deeper change is who lives here.
-Dialogue: 0,0:03:11.22,0:03:19.17,Main,,0,0,0,,In 2000, 73 percent of residents were White and just 6.7 percent African
-Dialogue: 0,0:03:19.17,0:03:20.17,Main,,0,0,0,,American.
-Dialogue: 0,0:03:20.17,0:03:25.68,Main,,0,0,0,,Today, residents who are White alone number 3,661.
-Dialogue: 0,0:03:25.68,0:03:29.99,Main,,0,0,0,,Black or African American alone, 5,975.
-Dialogue: 0,0:03:29.99,0:03:37.49,Main,,0,0,0,,A 2,314-person gap now favoring the Black population — in a city the
-Dialogue: 0,0:03:37.49,0:03:42.78,Main,,0,0,0,,2000 census counted just 804 residents in total.
-Dialogue: 0,0:03:42.78,0:03:49.07,Main,,0,0,0,,By ethnicity the town is 20.2 percent Hispanic or Latino.
-Dialogue: 0,0:03:49.07,0:03:50.84,Main,,0,0,0,,Median age 34.7.
-Dialogue: 0,0:03:50.84,0:03:53.37,Main,,0,0,0,,And the money followed.
-Dialogue: 0,0:03:53.37,0:04:01.10,Main,,0,0,0,,Median household income is 144,092 dollars, in 2024 inflation-adjusted
-Dialogue: 0,0:04:01.10,0:04:02.10,Main,,0,0,0,,dollars.
-Dialogue: 0,0:04:02.10,0:04:10.04,Main,,0,0,0,,1,987 of 4,175 households — 47.6 percent — earn 150,000 dollars or more.
-Dialogue: 0,0:04:10.04,0:04:12.02,Main,,0,0,0,,Median home value:
-Dialogue: 0,0:04:12.02,0:04:13.79,Main,,0,0,0,,405,700 dollars.
-Dialogue: 0,0:04:13.79,0:04:21.51,Main,,0,0,0,,A place that held at 27 residents for fifty years now has a median age
-Dialogue: 0,0:04:21.51,0:04:28.46,Main,,0,0,0,,in the mid-thirties and half its households making six figures.
-Dialogue: 0,0:04:28.46,0:04:32.88,Main,,0,0,0,,That's not one story layered on another.
-Dialogue: 0,0:04:32.88,0:04:34.99,Main,,0,0,0,,That's a different town.
-Dialogue: 0,0:04:35.14,0:04:40.27,Main,,0,0,0,,The school system was built, and rebuilt, and built again.
-Dialogue: 0,0:04:40.27,0:04:46.54,Main,,0,0,0,,An elementary school was established in 1911, and a previous version of
-Dialogue: 0,0:04:46.54,0:04:49.37,Main,,0,0,0,,Iowa Colony High School in 1912.
-Dialogue: 0,0:04:49.37,0:04:55.39,Main,,0,0,0,,Alvin High served every Iowa Colony resident until the fall of 2006,
-Dialogue: 0,0:04:55.39,0:05:01.75,Main,,0,0,0,,when Manvel High opened — taking ninth and tenth grades, then phasing in
-Dialogue: 0,0:05:01.75,0:05:04.93,Main,,0,0,0,,eleventh and twelfth over two years.
-Dialogue: 0,0:05:04.93,0:05:11.30,Main,,0,0,0,,The next rebuild came in 2015, when Manvel Junior High became the junior
-Dialogue: 0,0:05:11.30,0:05:14.39,Main,,0,0,0,,high for almost all of Iowa Colony.
-Dialogue: 0,0:05:14.39,0:05:20.40,Main,,0,0,0,,Then in 2022, Iowa Colony High School opened, relieving Manvel High.
-Dialogue: 0,0:05:20.40,0:05:23.85,Main,,0,0,0,,The split still looks strange on a map.
-Dialogue: 0,0:05:23.85,0:05:30.22,Main,,0,0,0,,Jackie Doucet Caffey Junior High, in Manvel, serves most of Iowa Colony.
-Dialogue: 0,0:05:30.22,0:05:33.84,Main,,0,0,0,,Iowa Colony High serves almost all of it.
-Dialogue: 0,0:05:33.84,0:05:38.44,Main,,0,0,0,,Sections north of Highway 6 still go to Manvel High.
-Dialogue: 0,0:05:38.74,0:05:43.00,Main,,0,0,0,,Here is the thing about a master-planned community:
-Dialogue: 0,0:05:43.00,0:05:46.60,Main,,0,0,0,,the plans outlive the people who draw them.
-Dialogue: 0,0:05:46.60,0:05:51.11,Main,,0,0,0,,Sterling Lakes at Iowa Colony is the clearest example.
-Dialogue: 0,0:05:51.11,0:05:56.87,Main,,0,0,0,,Iowa Colony's own Planning and Zoning Commission approves its plats —
-Dialogue: 0,0:05:56.87,0:06:02.56,Main,,0,0,0,,it's genuinely inside the city limits, not a neighbor with a similar
-Dialogue: 0,0:06:02.56,0:06:03.56,Main,,0,0,0,,name.
-Dialogue: 0,0:06:03.56,0:06:07.65,Main,,0,0,0,,The northern phase sits directly off Highway 288.
-Dialogue: 0,0:06:07.65,0:06:13.25,Main,,0,0,0,,Once complete, the development totals 500-plus acres and 890 homes.
-Dialogue: 0,0:06:13.25,0:06:19.10,Main,,0,0,0,,And the city isn't just approving subdivisions — it's approving scale.
-Dialogue: 0,0:06:19.10,0:06:24.53,Main,,0,0,0,,The developer of Creekhaven, a 950-acre master-planned community,
-Dialogue: 0,0:06:24.53,0:06:29.96,Main,,0,0,0,,formally asked the city for more flexible signage rules, arguing:
-Dialogue: 0,0:06:29.96,0:06:35.48,Main,,0,0,0,,"a 950-acre development warrants greater flexibility in signage to
-Dialogue: 0,0:06:35.48,0:06:40.99,Main,,0,0,0,,reflect its scale, investment, and multi-year build-out." The same
-Dialogue: 0,0:06:40.99,0:06:47.01,Main,,0,0,0,,packets show Sierra Vista West, Meridiana, Ellwood, and a Sunset Prairie
-Dialogue: 0,0:06:47.01,0:06:51.35,Main,,0,0,0,,plan of development moving through the same process.
-Dialogue: 0,0:06:51.35,0:06:55.20,Main,,0,0,0,,That's the real texture of modern Iowa Colony.
-Dialogue: 0,0:06:55.20,0:06:59.78,Main,,0,0,0,,Not a city that grew once — a city that keeps being redrawn.
-Dialogue: 0,0:06:59.93,0:07:06.31,Main,,0,0,0,,The town's fiscal 2026-27 materials show what it's doing with those home
-Dialogue: 0,0:07:06.31,0:07:07.37,Main,,0,0,0,,rule powers:
-Dialogue: 0,0:07:07.37,0:07:12.87,Main,,0,0,0,,a proposed budget and an adopted budget, the Crime Control and
-Dialogue: 0,0:07:12.87,0:07:18.54,Main,,0,0,0,,Prevention District plan, tax rate ordinance 2026-18, and public
-Dialogue: 0,0:07:18.54,0:07:20.93,Main,,0,0,0,,hearings on a tax increase.
-Dialogue: 0,0:07:20.93,0:07:27.05,Main,,0,0,0,,Infrastructure is catching up — the city is advertising the 2026 Road
-Dialogue: 0,0:07:27.05,0:07:30.41,Main,,0,0,0,,Improvement Project on County Road 48.
-Dialogue: 0,0:07:30.41,0:07:35.29,Main,,0,0,0,,And the school system built twice is being built again.
-Dialogue: 0,0:07:35.29,0:07:40.87,Main,,0,0,0,,Iowa Colony Junior High was under construction in June of 2024.
-Dialogue: 0,0:07:40.87,0:07:43.97,Main,,0,0,0,,The civic calendar is concrete too:
-Dialogue: 0,0:07:43.97,0:07:50.26,Main,,0,0,0,,Festival of Lights on December 4th, an MLK Parade on January 16th, City
-Dialogue: 0,0:07:50.26,0:07:52.48,Main,,0,0,0,,Council on December 21st.
-Dialogue: 0,0:07:52.78,0:07:57.56,Main,,0,0,0,,Iowa Colony didn't arrive at any of this by being discovered.
-Dialogue: 0,0:07:57.56,0:08:03.05,Main,,0,0,0,,It grew sideways — because Houston pushed south, because a highway ran
-Dialogue: 0,0:08:03.05,0:08:08.69,Main,,0,0,0,,through it, and because the land was cheap, and flat, and far enough out
-Dialogue: 0,0:08:08.69,0:08:09.69,Main,,0,0,0,,to build on.
-Dialogue: 0,0:08:09.69,0:08:12.44,Main,,0,0,0,,It kept its identity the whole way:
-Dialogue: 0,0:08:12.44,0:08:17.85,Main,,0,0,0,,the name of the Iowans who founded it, the school it had to build and
-Dialogue: 0,0:08:17.85,0:08:23.26,Main,,0,0,0,,rebuild and build again, and the subdivisions that keep redrawing the
-Dialogue: 0,0:08:23.26,0:08:24.26,Main,,0,0,0,,map.
-Dialogue: 0,0:08:24.26,0:08:29.90,Main,,0,0,0,,Home rule means the budget, the tax rate, the roads, and the schools are
-Dialogue: 0,0:08:29.90,0:08:31.47,Main,,0,0,0,,all decided locally.
-Dialogue: 0,0:08:31.47,0:08:36.64,Main,,0,0,0,,That's what makes Iowa Colony its own thing, rather than a line on
-Dialogue: 0,0:08:36.64,0:08:37.82,Main,,0,0,0,,Pearland's map.
-Dialogue: 0,0:08:37.82,0:08:41.30,Main,,0,0,0,,The Iowa Colony Ledger · Deal Making 10,000 Residual
+Dialogue: 0,0:00:00.15,0:00:02.32,Main,,0,0,0,,Twenty-seven residents in 1908.
+Dialogue: 0,0:00:02.32,0:00:03.72,Main,,0,0,0,,Twelve thousand now.
+Dialogue: 0,0:00:03.72,0:00:08.49,Main,,0,0,0,,This is Iowa Colony, Texas — a town on State Highway 288, twenty-two
+Dialogue: 0,0:00:08.49,0:00:10.73,Main,,0,0,0,,miles south of downtown Houston.
+Dialogue: 0,0:00:10.73,0:00:14.45,Main,,0,0,0,,And this is the story of how it kept building itself.
+Dialogue: 0,0:00:14.75,0:00:19.20,Main,,0,0,0,,It was founded in 1908 by the Emigration Land Company of Des Moines,
+Dialogue: 0,0:00:19.20,0:00:20.20,Main,,0,0,0,,Iowa.
+Dialogue: 0,0:00:20.20,0:00:24.06,Main,,0,0,0,,Iowans naming a Texas settlement after the state they left.
+Dialogue: 0,0:00:24.06,0:00:25.96,Main,,0,0,0,,A post office opened in 1919.
+Dialogue: 0,0:00:25.96,0:00:27.66,Main,,0,0,0,,Rice farming came in 1920.
+Dialogue: 0,0:00:27.66,0:00:29.56,Main,,0,0,0,,Then almost nothing happened.
+Dialogue: 0,0:00:29.56,0:00:34.07,Main,,0,0,0,,The town never got its own railroad — residents used the line through
+Dialogue: 0,0:00:34.07,0:00:35.07,Main,,0,0,0,,nearby Manvel.
+Dialogue: 0,0:00:35.07,0:00:39.39,Main,,0,0,0,,The population grew to twenty-seven, and stayed there, essentially
+Dialogue: 0,0:00:39.39,0:00:41.42,Main,,0,0,0,,unchanged, until the mid-1960s.
+Dialogue: 0,0:00:41.42,0:00:43.45,Main,,0,0,0,,The post office closed by 1961.
+Dialogue: 0,0:00:43.45,0:00:47.96,Main,,0,0,0,,This photograph, from November 2nd, 1938, captures it better than any
+Dialogue: 0,0:00:47.96,0:00:52.48,Main,,0,0,0,,census could — a Climax-Molybdenum drill collar with a rough neck and
+Dialogue: 0,0:00:52.48,0:00:57.12,Main,,0,0,0,,fish-tail bit, shot in Iowa Colony by Robert Yarnall Richie, now in the
+Dialogue: 0,0:00:57.12,0:00:59.79,Main,,0,0,0,,DeGolyer Library at Southern Methodist University.
+Dialogue: 0,0:00:59.94,0:01:04.30,Main,,0,0,0,,In the 1960s the settlement began to grow vigorously as part of the
+Dialogue: 0,0:01:04.30,0:01:05.67,Main,,0,0,0,,greater Houston area.
+Dialogue: 0,0:01:05.67,0:01:07.23,Main,,0,0,0,,It incorporated in 1972.
+Dialogue: 0,0:01:07.23,0:01:09.64,Main,,0,0,0,,The 2010 Census counted 1,170 people.
+Dialogue: 0,0:01:09.64,0:01:11.14,Main,,0,0,0,,Then it crossed a line.
+Dialogue: 0,0:01:11.14,0:01:15.76,Main,,0,0,0,,In 2020, Iowa Colony passed the 5,000-person threshold required to seek
+Dialogue: 0,0:01:15.76,0:01:20.38,Main,,0,0,0,,home rule status, and voters approved the Home Rule Charter on November
+Dialogue: 0,0:01:20.38,0:01:21.38,Main,,0,0,0,,3rd, 2020.
+Dialogue: 0,0:01:21.38,0:01:26.07,Main,,0,0,0,,The city runs in the council-manager form of government — a city manager
+Dialogue: 0,0:01:26.07,0:01:29.39,Main,,0,0,0,,handling daily operations under an elected council.
+Dialogue: 0,0:01:29.39,0:01:32.58,Main,,0,0,0,,It's a small operation in the most literal sense:
+Dialogue: 0,0:01:32.58,0:01:37.26,Main,,0,0,0,,the city hall, community center, and municipal court share one building,
+Dialogue: 0,0:01:37.26,0:01:39.80,Main,,0,0,0,,right next door to the fire department.
+Dialogue: 0,0:01:39.80,0:01:41.69,Main,,0,0,0,,And there was the speed trap.
+Dialogue: 0,0:01:41.69,0:01:45.86,Main,,0,0,0,,In the early 1990s Iowa Colony gained notoriety as a major one —
+Dialogue: 0,0:01:45.86,0:01:50.35,Main,,0,0,0,,significant enough that the Houston Chronicle ran "Iowa Colony fights
+Dialogue: 0,0:01:50.35,0:01:52.95,Main,,0,0,0,,image as speed trap" on April 7th, 1991.
+Dialogue: 0,0:01:52.95,0:01:54.38,Main,,0,0,0,,The episode had teeth.
+Dialogue: 0,0:01:54.38,0:01:58.42,Main,,0,0,0,,It was an inspiration for a Texas statute limiting the profits
+Dialogue: 0,0:01:58.42,0:02:01.02,Main,,0,0,0,,municipalities could make from speed traps.
+Dialogue: 0,0:02:01.17,0:02:06.59,Main,,0,0,0,,Here the story turns, because the town that grew isn't the town that
+Dialogue: 0,0:02:06.59,0:02:07.59,Main,,0,0,0,,was.
+Dialogue: 0,0:02:07.59,0:02:10.53,Main,,0,0,0,,The 2020 Census counted 8,154 people.
+Dialogue: 0,0:02:10.53,0:02:15.55,Main,,0,0,0,,The latest American Community Survey five-year release puts the
+Dialogue: 0,0:02:15.55,0:02:17.22,Main,,0,0,0,,population at 12,891.
+Dialogue: 0,0:02:17.22,0:02:20.41,Main,,0,0,0,,But the deeper change is who lives here.
+Dialogue: 0,0:02:20.41,0:02:26.14,Main,,0,0,0,,In 2000, 73 percent of residents were White and just 6.7 percent African
+Dialogue: 0,0:02:26.14,0:02:27.14,Main,,0,0,0,,American.
+Dialogue: 0,0:02:27.14,0:02:31.12,Main,,0,0,0,,Today, residents who are White alone number 3,661.
+Dialogue: 0,0:02:31.12,0:02:34.23,Main,,0,0,0,,Black or African American alone, 5,975.
+Dialogue: 0,0:02:34.23,0:02:39.64,Main,,0,0,0,,A 2,314-person gap now favoring the Black population — in a city the
+Dialogue: 0,0:02:39.64,0:02:43.47,Main,,0,0,0,,2000 census counted just 804 residents in total.
+Dialogue: 0,0:02:43.47,0:02:48.01,Main,,0,0,0,,By ethnicity the town is 20.2 percent Hispanic or Latino.
+Dialogue: 0,0:02:48.01,0:02:49.28,Main,,0,0,0,,Median age 34.7.
+Dialogue: 0,0:02:49.28,0:02:51.11,Main,,0,0,0,,And the money followed.
+Dialogue: 0,0:02:51.11,0:02:56.69,Main,,0,0,0,,Median household income is 144,092 dollars, in 2024 inflation-adjusted
+Dialogue: 0,0:02:56.69,0:02:57.69,Main,,0,0,0,,dollars.
+Dialogue: 0,0:02:57.69,0:03:03.42,Main,,0,0,0,,1,987 of 4,175 households — 47.6 percent — earn 150,000 dollars or more.
+Dialogue: 0,0:03:03.42,0:03:04.85,Main,,0,0,0,,Median home value:
+Dialogue: 0,0:03:04.85,0:03:06.13,Main,,0,0,0,,405,700 dollars.
+Dialogue: 0,0:03:06.13,0:03:11.70,Main,,0,0,0,,A place that held at 27 residents for fifty years now has a median age
+Dialogue: 0,0:03:11.70,0:03:16.72,Main,,0,0,0,,in the mid-thirties and half its households making six figures.
+Dialogue: 0,0:03:16.72,0:03:19.91,Main,,0,0,0,,That's not one story layered on another.
+Dialogue: 0,0:03:19.91,0:03:20.64,Main,,0,0,0,,That's a different town.
+Dialogue: 0,0:03:20.79,0:03:24.63,Main,,0,0,0,,The school system was built, and rebuilt, and built again.
+Dialogue: 0,0:03:24.63,0:03:29.34,Main,,0,0,0,,An elementary school was established in 1911, and a previous version of
+Dialogue: 0,0:03:29.34,0:03:31.46,Main,,0,0,0,,Iowa Colony High School in 1912.
+Dialogue: 0,0:03:31.46,0:03:35.96,Main,,0,0,0,,Alvin High served every Iowa Colony resident until the fall of 2006,
+Dialogue: 0,0:03:35.96,0:03:40.73,Main,,0,0,0,,when Manvel High opened — taking ninth and tenth grades, then phasing in
+Dialogue: 0,0:03:40.73,0:03:43.11,Main,,0,0,0,,eleventh and twelfth over two years.
+Dialogue: 0,0:03:43.11,0:03:47.88,Main,,0,0,0,,The next rebuild came in 2015, when Manvel Junior High became the junior
+Dialogue: 0,0:03:47.88,0:03:50.20,Main,,0,0,0,,high for almost all of Iowa Colony.
+Dialogue: 0,0:03:50.20,0:03:54.71,Main,,0,0,0,,Then in 2022, Iowa Colony High School opened, relieving Manvel High.
+Dialogue: 0,0:03:54.71,0:03:57.29,Main,,0,0,0,,The split still looks strange on a map.
+Dialogue: 0,0:03:57.29,0:04:02.06,Main,,0,0,0,,Jackie Doucet Caffey Junior High, in Manvel, serves most of Iowa Colony.
+Dialogue: 0,0:04:02.06,0:04:04.78,Main,,0,0,0,,Iowa Colony High serves almost all of it.
+Dialogue: 0,0:04:04.78,0:04:08.22,Main,,0,0,0,,Sections north of Highway 6 still go to Manvel High.
+Dialogue: 0,0:04:08.52,0:04:11.57,Main,,0,0,0,,Here is the thing about a master-planned community:
+Dialogue: 0,0:04:11.57,0:04:14.15,Main,,0,0,0,,the plans outlive the people who draw them.
+Dialogue: 0,0:04:14.15,0:04:17.38,Main,,0,0,0,,Sterling Lakes at Iowa Colony is the clearest example.
+Dialogue: 0,0:04:17.38,0:04:21.51,Main,,0,0,0,,Iowa Colony's own Planning and Zoning Commission approves its plats —
+Dialogue: 0,0:04:21.51,0:04:25.58,Main,,0,0,0,,it's genuinely inside the city limits, not a neighbor with a similar
+Dialogue: 0,0:04:25.58,0:04:26.58,Main,,0,0,0,,name.
+Dialogue: 0,0:04:26.58,0:04:29.52,Main,,0,0,0,,The northern phase sits directly off Highway 288.
+Dialogue: 0,0:04:29.52,0:04:33.53,Main,,0,0,0,,Once complete, the development totals 500-plus acres and 890 homes.
+Dialogue: 0,0:04:33.53,0:04:37.72,Main,,0,0,0,,And the city isn't just approving subdivisions — it's approving scale.
+Dialogue: 0,0:04:37.72,0:04:41.61,Main,,0,0,0,,The developer of Creekhaven, a 950-acre master-planned community,
+Dialogue: 0,0:04:41.61,0:04:45.50,Main,,0,0,0,,formally asked the city for more flexible signage rules, arguing:
+Dialogue: 0,0:04:45.50,0:04:49.45,Main,,0,0,0,,"a 950-acre development warrants greater flexibility in signage to
+Dialogue: 0,0:04:49.45,0:04:53.40,Main,,0,0,0,,reflect its scale, investment, and multi-year build-out." The same
+Dialogue: 0,0:04:53.40,0:04:57.71,Main,,0,0,0,,packets show Sierra Vista West, Meridiana, Ellwood, and a Sunset Prairie
+Dialogue: 0,0:04:57.71,0:05:00.82,Main,,0,0,0,,plan of development moving through the same process.
+Dialogue: 0,0:05:00.82,0:05:03.58,Main,,0,0,0,,That's the real texture of modern Iowa Colony.
+Dialogue: 0,0:05:03.58,0:05:06.62,Main,,0,0,0,,Not a city that grew once — a city that keeps being redrawn.
+Dialogue: 0,0:05:06.77,0:05:11.55,Main,,0,0,0,,The town's fiscal 2026-27 materials show what it's doing with those home
+Dialogue: 0,0:05:11.55,0:05:12.55,Main,,0,0,0,,rule powers:
+Dialogue: 0,0:05:12.55,0:05:16.66,Main,,0,0,0,,a proposed budget and an adopted budget, the Crime Control and
+Dialogue: 0,0:05:16.66,0:05:20.90,Main,,0,0,0,,Prevention District plan, tax rate ordinance 2026-18, and public
+Dialogue: 0,0:05:20.90,0:05:22.69,Main,,0,0,0,,hearings on a tax increase.
+Dialogue: 0,0:05:22.69,0:05:27.27,Main,,0,0,0,,Infrastructure is catching up — the city is advertising the 2026 Road
+Dialogue: 0,0:05:27.27,0:05:29.79,Main,,0,0,0,,Improvement Project on County Road 48.
+Dialogue: 0,0:05:29.79,0:05:33.44,Main,,0,0,0,,And the school system built twice is being built again.
+Dialogue: 0,0:05:33.44,0:05:37.62,Main,,0,0,0,,Iowa Colony Junior High was under construction in June of 2024.
+Dialogue: 0,0:05:37.62,0:05:39.94,Main,,0,0,0,,The civic calendar is concrete too:
+Dialogue: 0,0:05:39.94,0:05:44.65,Main,,0,0,0,,Festival of Lights on December 4th, an MLK Parade on January 16th, City
+Dialogue: 0,0:05:44.65,0:05:46.25,Main,,0,0,0,,Council on December 21st.
+Dialogue: 0,0:05:46.40,0:05:50.46,Main,,0,0,0,,Iowa Colony didn't arrive at any of this by being discovered.
+Dialogue: 0,0:05:50.46,0:05:55.13,Main,,0,0,0,,It grew sideways — because Houston pushed south, because a highway ran
+Dialogue: 0,0:05:55.13,0:05:59.92,Main,,0,0,0,,through it, and because the land was cheap, and flat, and far enough out
+Dialogue: 0,0:05:59.92,0:06:00.92,Main,,0,0,0,,to build on.
+Dialogue: 0,0:06:00.92,0:06:03.25,Main,,0,0,0,,It kept its identity the whole way:
+Dialogue: 0,0:06:03.25,0:06:07.85,Main,,0,0,0,,the name of the Iowans who founded it, the school it had to build and
+Dialogue: 0,0:06:07.85,0:06:12.45,Main,,0,0,0,,rebuild and build again, and the subdivisions that keep redrawing the
+Dialogue: 0,0:06:12.45,0:06:13.45,Main,,0,0,0,,map.
+Dialogue: 0,0:06:13.45,0:06:18.24,Main,,0,0,0,,Home rule means the budget, the tax rate, the roads, and the schools are
+Dialogue: 0,0:06:18.24,0:06:19.57,Main,,0,0,0,,all decided locally.
+Dialogue: 0,0:06:19.57,0:06:23.97,Main,,0,0,0,,That's what makes Iowa Colony its own thing, rather than a line on
+Dialogue: 0,0:06:23.97,0:06:24.97,Main,,0,0,0,,Pearland's map.
+Dialogue: 0,0:06:24.97,0:06:27.65,Main,,0,0,0,,The Iowa Colony Ledger · Deal Making 10,000 Residual
