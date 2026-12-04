@@ -367,6 +367,28 @@ open(f"{SITE}/feed.html", "w").write(feed_page.replace("{}", "\n".join(allitems)
 for f in os.listdir(f"{D}/images"):
     shutil.copy2(f"{D}/images/{f}", f"{IMG_OUT}/{f}")
 
+# the master plan is a 2MB 3894px PNG - overkill on the web.
+# Downscale to 1600px wide JPEG and point the article at that instead.
+try:
+    from PIL import Image
+    _src = f"{IMG_OUT}/Canterra_Creek_master_plan.png"
+    if os.path.exists(_src):
+        _im = Image.open(_src).convert("RGB")
+        if _im.size[0] > 1600:
+            _im = _im.resize((1600, int(1600 * _im.size[1] / _im.size[0])), Image.LANCZOS)
+        _out = f"{IMG_OUT}/Canterra_Creek_master_plan.jpg"
+        _im.save(_out, "JPEG", quality=88, optimize=True, progressive=True)
+        for _f in ("index.html", "canterra.html"):
+            _p = f"{SITE}/{_f}"
+            if os.path.exists(_p):
+                _h = open(_p).read().replace(
+                    "assets/images/Canterra_Creek_master_plan.png",
+                    "assets/images/Canterra_Creek_master_plan.jpg")
+                open(_p, "w").write(_h)
+        print("optimized master plan ->", f"{os.path.getsize(_out)/1e6:.2f} MB")
+except Exception as _e:
+    print("image optimize skipped:", _e)
+
 json.dump({"generated": feed["generated"], "feeds": feed["status"],
            "items": len(items), "local": len(local_items)},
           open(f"{SITE}/feed-summary.json", "w"), indent=1)
