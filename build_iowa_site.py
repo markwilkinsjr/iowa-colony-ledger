@@ -4,23 +4,77 @@
 Converts the verified Markdown article into a styled, readable news page and
 pulls the live RSS items in as a sidebar "Local Wire" section.
 """
-import os, re, json, html, shutil, subprocess
+import os, re, json, html, shutil, subprocess, sys
 
 D = "/home/markwilkinsjr/research/iowa_colony"
+CANONICAL_BASE = "https://markwilkinsjr.github.io/iowa-colony-ledger/"
+
 SITE = "/home/markwilkinsjr/iowa-colony-site"
 IMG_OUT = f"{SITE}/assets/images"
 
 # ---------------------------------------------------------------- article md
+# Every article belongs to a CLUSTER. Clusters drive the hub pages, the nav,
+# and the cross-links. Order within a cluster is the reading order.
+#
+#   ARTICLES = [ (slug, md_path, cluster, title_override), ... ]
+#   CLUSTERS = { cluster: (display_name, blurb, accent) }
+
+# The interlink map is the single source of truth for slugs, clusters,
+# keywords and internal links. The builder reads it so the hub, the nav,
+# the "Keep reading" block and the SEO metadata never drift.
+sys.path.insert(0, "/home/markwilkinsjr")
+from interlink_map import ARTICLES as IL_ARTICLES, CLUSTERS as IL_CLUSTERS, LINKS as IL_LINKS
+
+KEYWORDS = {a["slug"]: ([a["primary"]] + a.get("secondary", [])) for a in IL_ARTICLES}
+A_IMG = {}
+
+CLUSTERS = {
+    "iowa-colony": ("Iowa Colony", "The incorporated city in Brazoria County, on SH 288 south of Pearland.", "ic"),
+    "canterra-creek": ("Canterra Creek", "380 acres on County Road 57 inside Iowa Colony city limits.", "cc"),
+    "manvel": ("Manvel", "A Brazoria County city on SH 6, ten minutes up the corridor from Iowa Colony.", "mv"),
+    "pearland": ("Pearland", "Three counties, one city. The biggest town on the 288.", "pl"),
+    "new-homes": ("New Homes", "What is actually for sale, and who is building it.", "nh"),
+}
+# IL_CLUSTERS entries are (display_name, blurb); the builder wants a third
+# accent slot. Normalize both shapes to 3-tuples.
+for _k, _v in IL_CLUSTERS.items():
+    if len(_v) == 2:
+        CLUSTERS[_k] = (_v[0], _v[1], _k[:2])
+CLUSTERS.update({_k: (_v[0], _v[1], _v[2] if len(_v) > 2 else _k[:2])
+                  for _k, _v in IL_CLUSTERS.items()})
+
+# slug -> markdown filename. Articles whose .md is missing are skipped at build
+# time, so the map can list planned pages before they are written.
+MD_NAMES = {
+    "index": "iowa-colony-feature.md",
+    "canterra": "canterra-creek-feature.md",
+    "manvel": "manvel-feature.md",
+    "manvel-high-school": "manvel-high-school-feature.md",
+    "manvel-town-center": "manvel-town-center-feature.md",
+    "manvel-homes-for-sale": "manvel-homes-for-sale-feature.md",
+    "pomona-manvel": "pomona-manvel-feature.md",
+    "manvel-jesus": "manvel-jesus-feature.md",
+    "build-your-own-manvel": "build-your-own-manvel-feature.md",
+    "is-manvel-safe": "is-manvel-safe-feature.md",
+    "where-is-manvel": "where-is-manvel-feature.md",
+    "is-manvel-good-place": "is-manvel-good-place-feature.md",
+    "manvel-county": "manvel-county-feature.md",
+    "pearland-isd": "pearland-isd-feature.md",
+    "where-is-pearland": "where-is-pearland-feature.md",
+    "pearland-to-houston": "pearland-to-houston-feature.md",
+    "is-pearland-good-place": "is-pearland-good-place-feature.md",
+    "new-homes-iowa-colony": "new-homes-iowa-colony-feature.md",
+}
+
 ARTICLES = [
-    ("index",   f"{D}/iowa-colony-feature.md",    "Iowa Colony: The Town That Kept Building Itself"),
-    ("canterra", f"{D}/canterra-creek-feature.md", "Canterra Creek: The Master-Planned Town Inside a Town That Kept Building Itself"),
+    (a["slug"], f"{D}/{MD_NAMES[a['slug']]}", a["cluster"], a["title"])
+    for a in IL_ARTICLES if a["slug"] in MD_NAMES
 ]
-KICKER = {"index": "Brazoria County · Texas",
-          "canterra": "Iowa Colony · Brazoria County · Texas"}
-BAND_H = {"index": "Iowa Colony by the numbers",
-          "canterra": "Canterra Creek by the numbers"}
-BAND_SUB = {"index": "U.S. Census Bureau · American Community Survey 2024 five-year release",
-            "canterra": "Developer filings · City of Iowa Colony P&Z records · LGI Homes release"}
+
+# Per-article page furniture.
+KICKER = {}
+BAND_H = {}
+BAND_SUB = {}
 STATS = {
   "index": [("12,891","Population"),("$144,092","Median household income"),
             ("47.6%","Households earning $150K+"),("$405,700","Median home value"),
@@ -29,6 +83,9 @@ STATS = {
                ("3","Homebuilders"),("3","Lazy rivers in the Starwood network"),
                ("1","Future Alvin ISD school site")],
 }
+
+# Extra pages that are not articles (the "all stories" hub).
+HUBS = ["hub"]
 
 
 def inline(s):
@@ -155,6 +212,61 @@ def linkify_refs(html_text):
         return (f'<a class="cite" href="#src-{n}" title="Source {n}">[{n}]</a>')
     return re.sub(r"\[(\d{1,2})\]", repl, html_text)
 
+def article_meta():
+    """Return {slug: (md_path, cluster, title)} for every article."""
+    out = {}
+    for slug, md, cluster, over in ARTICLES:
+        title = over
+        if title is None and os.path.exists(md):
+            body = open(md).read()
+            m = re.search(r"^#\s+(.+)$", body, re.M)
+            title = m.group(1).strip() if m else slug
+        out[slug] = (md, cluster, title or slug)
+    return out
+
+
+def nav_html(current):
+    """Cluster nav: one link per cluster, pointing at that cluster's lead story."""
+    meta = article_meta()
+    # lead story per cluster = first article in that cluster
+    lead = {}
+    for slug, md, cluster, over in ARTICLES:
+        if not os.path.exists(md):
+            continue
+        lead.setdefault(cluster, slug)
+    parts = []
+    for cluster, slug in lead.items():
+        if slug == current:
+            continue
+        disp = CLUSTERS[cluster][0]
+        fname = "index.html" if slug == "index" else f"{slug}.html"
+        parts.append(f'<a href="{fname}">{html.escape(disp)}</a>')
+    parts.append('<a href="hub.html">All Stories</a>')
+    return "\n      ".join(parts)
+
+
+def related_html(current, limit=6):
+    """Related story cards: same cluster first, then the rest."""
+    meta = article_meta()
+    cur = meta.get(current)
+    cur_cluster = cur[1] if cur else None
+    same, other = [], []
+    for slug, (md, cluster, title) in meta.items():
+        if slug == current:
+            continue
+        (same if cluster == cur_cluster else other).append((slug, cluster, title))
+    ordered = same + other
+    out = []
+    for slug, cluster, title in ordered[:limit]:
+        disp = CLUSTERS[cluster][0]
+        out.append(
+            f'<li><a href="{slug}.html">'
+            f'<span class="rel-k">{html.escape(disp)}</span>'
+            f'<span class="rel-t">{html.escape(title)}</span></a></li>'
+        )
+    return "\n      ".join(out)
+
+
 def render_article(md_path, override_title=None, slug="index"):
     """Render one article markdown file into a full HTML page string."""
     md = open(md_path).read()
@@ -186,7 +298,28 @@ def render_article(md_path, override_title=None, slug="index"):
         f'<div class="stat"><span class="stat-n">{html.escape(a)}</span>'
         f'<span class="stat-l">{html.escape(b)}</span></div>'
         for a, b in STATS.get(slug, STATS["index"]))
+    # ---- structured data (Article + FAQPage when the article has an FAQ) ----
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": title,
+        "description": deck,
+        "author": {"@type": "Organization", "name": "The 288 Local"},
+        "publisher": {"@type": "Organization", "name": "The 288 Local",
+                      "url": "https://the288localnews.beehiiv.com/"},
+        "datePublished": "2026-12-04",
+        "dateModified": "2026-12-04",
+        "mainEntityOfPage": {"@type": "WebPage",
+                             "@id": CANONICAL_BASE + ("" if slug == "index" else slug + ".html")},
+        "image": CANONICAL_BASE + "assets/images/" + (A_IMG.get(slug, "Canterra_Creek_pool.jpg")),
+        "keywords": ", ".join(KEYWORDS.get(slug, [])),
+    }
+    schema_json = json.dumps(schema, indent=1)
+
     return dict(title=title, deck=deck, byline=byline, article_html=article_html,
+                nav_html=nav_html(slug), related_html=related_html(slug),
+                schema_json=schema_json, keywords=", ".join(KEYWORDS.get(slug, [])),
+                canonical=CANONICAL_BASE + ("" if slug == "index" else slug + ".html"),
                 sources_html=sources_html, slug=slug, kicker=KICKER.get(slug, "Brazoria County · Texas"),
                 readtime=f"{round(n/270)} minute read", band_h=BAND_H.get(slug, "Iowa Colony by the numbers"),
                 stats_html=stats_html, band_sub=BAND_SUB.get(slug, "U.S. Census Bureau · American Community Survey 2024 five-year release"))
@@ -247,9 +380,18 @@ def make_page(A):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(A["title"])} — The Iowa Colony Ledger</title>
+<title>{html.escape(A["title"])} | The 288 Local</title>
 <meta name="description" content="{html.escape(A["deck"])}">
+<meta name="keywords" content="{html.escape(A.get("keywords",""))}">
+<meta property="og:title" content="{html.escape(A["title"])}">
+<meta property="og:description" content="{html.escape(A["deck"])}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The 288 Local">
+<meta property="og:url" content="{html.escape(A.get("canonical","https://markwilkinsjr.github.io/iowa-colony-ledger/"))}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{html.escape(A.get("canonical","https://markwilkinsjr.github.io/iowa-colony-ledger/"))}">
 <link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{A["schema_json"]}</script>
 </head>
 <body>
 
@@ -264,7 +406,7 @@ def make_page(A):
       <a href="#wire">Local Wire</a>
       <a href="#data">By the Numbers</a>
       <a href="#sources">Sources</a>
-      <a href="canterra.html">Canterra Creek</a>
+      {A["nav_html"]}
       <a class="sub-btn" href="https://the288localnews.beehiiv.com/subscribe" target="_blank" rel="noopener">Subscribe free</a>
     </nav>
     <button class="theme-toggle" id="tt" aria-label="Toggle light and dark">◐</button>
@@ -325,6 +467,14 @@ def make_page(A):
 
 </main>
 
+<section class="related" id="related">
+  <div class="wrap">
+    <h2 class="band-h">Keep reading</h2>
+    <p class="band-sub">More from the 288 corridor.</p>
+    <ul class="rel-list">{A["related_html"]}</ul>
+  </div>
+</section>
+
 <section class="cta-band">
   <div class="wrap cta-band-in">
     <div class="cta-band-t">
@@ -361,12 +511,126 @@ def make_page(A):
 </html>
 """
 
+# ------------------------------------------------------------------ hub page
+def build_hub():
+    """The 'All Stories' page: every article grouped by cluster."""
+    meta = article_meta()
+    by_cluster = {}
+    for slug, (md, cluster, title) in meta.items():
+        if not os.path.exists(md):
+            continue
+        by_cluster.setdefault(cluster, []).append((slug, title))
+    # keep cluster order as declared
+    sections = []
+    for cid, (disp, blurb, accent) in CLUSTERS.items():
+        items = by_cluster.get(cid)
+        if not items:
+            continue
+        cards = []
+        for slug, title in items:
+            fname = "index.html" if slug == "index" else f"{slug}.html"
+            cards.append(
+                f'<li class="hub-card"><a href="{fname}">'
+                f'<span class="rel-k">{html.escape(disp)}</span>'
+                f'<span class="rel-t">{html.escape(title)}</span>'
+                f'<span class="hub-go">Read \u2192</span></a></li>'
+            )
+        sections.append(
+            f'<section class="hub-sec"><p class="hub-k">{html.escape(disp)}</p>'
+            f'<p class="hub-blurb">{html.escape(blurb)}</p>'
+            f'<ul class="hub-list">{"".join(cards)}</ul></section>'
+        )
+    return "".join(sections)
+
+
+HUB_PAGE = """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All Stories &mdash; The 288 Local</title>
+<meta name="description" content="Every story from The 288 Local: Iowa Colony, Manvel and Pearland on the SH 288 corridor.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap site-in">
+    <a class="brand" href="index.html"><span class="brand-mark">288</span>
+      <span class="brand-name">The 288 Local</span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="feed.html">Local Wire</a>
+      <a class="sub-btn" href="https://the288localnews.beehiiv.com/subscribe" target="_blank" rel="noopener">Subscribe free</a>
+    </nav>
+    <button class="theme-toggle" id="tt" aria-label="Toggle light and dark">\u25d0</button>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Brazoria County \u00b7 Texas \u00b7 The SH 288 corridor</p>
+    <h1>Every story, in one place</h1>
+    <p class="deck">Iowa Colony, Manvel and Pearland &mdash; what is opening, what is being
+    built, and what the numbers say. Free, twice a week.</p>
+  </div>
+</section>
+<section class="feature">
+  <div class="wrap">
+    <div class="hub-wrap">{HUB}</div>
+  </div>
+</section>
+</main>
+<section class="cta-band">
+  <div class="wrap cta-band-in">
+    <div class="cta-band-t">
+      <p class="cta-band-k">The 288 Local</p>
+      <h2 class="cta-band-h">The 5-minute guide to the 288 corridor.</h2>
+      <p class="cta-band-s">Free, twice a week. Iowa Colony, Manvel and Pearland &mdash;
+      what is opening, happening and worth knowing.</p>
+    </div>
+    <a class="cta-band-btn" href="https://the288localnews.beehiiv.com/subscribe" target="_blank" rel="noopener">Get on the list</a>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap">
+    <p><strong>The 288 Local</strong> &mdash; a sample local newsletter for Brazoria County, Texas.
+    Published by Deal Making 10,000 Residual.</p>
+    <p class="fine">All figures trace to the sources listed in each article.</p>
+  </div>
+</footer>
+<script>
+(function(){{
+  var b=document.getElementById('tt');
+  var saved=null;
+  try{{saved=localStorage.getItem('icl-theme');}}catch(e){{}}
+  if(saved) b.setAttribute('data-theme',saved);
+  b.addEventListener('click',function(){{
+    var cur=b.getAttribute('data-theme')==='light'?'dark':'light';
+    b.setAttribute('data-theme',cur);
+    localStorage.setItem('icl-theme',cur);
+  }});
+}})();
+</script>
+</body>
+</html>
+"""
+
 os.makedirs(IMG_OUT, exist_ok=True)
-for slug, mdpath, otitle in ARTICLES:
+for slug, mdpath, cluster, otitle in ARTICLES:
+    if not os.path.exists(mdpath):
+        print("SKIP (missing):", slug, mdpath)
+        continue
     A = render_article(mdpath, otitle, slug)
+    A["kicker"] = KICKER.get(slug, CLUSTERS[cluster][0] + " \u00b7 Brazoria County \u00b7 Texas")
+    A["band_h"] = BAND_H.get(slug, CLUSTERS[cluster][0] + " by the numbers")
+    A["band_sub"] = BAND_SUB.get(slug, "U.S. Census Bureau \u00b7 American Community Survey 2024 five-year release")
     fname = "index.html" if slug == "index" else f"{slug}.html"
     open(f"{SITE}/{fname}", "w").write(make_page(A))
     print(f"wrote {fname}")
+
+# hub page
+open(f"{SITE}/hub.html", "w").write(HUB_PAGE.replace("{HUB}", build_hub()))
+print("wrote hub.html")
 
 # feed page
 feed_page = f"""<!DOCTYPE html>
