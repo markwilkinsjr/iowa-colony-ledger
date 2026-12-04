@@ -202,3 +202,9 @@ tbody tr:hover td{background:var(--rail-bg)}
   .fig img{border:none}
   a{color:#000}
 }
+
+/* ---------------------------------------------------------------- video */
+.videosection{padding:52px 0;border-bottom:1px solid var(--line)}
+.video-wrap{max-width:1100px;margin:24px 0 14px;border-radius:12px;overflow:hidden;
+  border:1px solid var(--line);background:#000;box-shadow:var(--shadow)}
+.video-wrap video{width:100%;height:auto;display:block;aspect-ratio:16/9}
