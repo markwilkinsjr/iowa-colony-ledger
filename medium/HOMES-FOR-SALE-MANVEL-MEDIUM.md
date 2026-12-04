@@ -8,6 +8,8 @@
 
 > **The newest homes are the most predictable, and the oldest homes are the most likely to hide a capital project.**
 
+![Pearland, Texas, in the Houston–The Woodlands–Sugar Land metroplex.](images/where-is-pearland__New_Development_Pearland_Texas_16259755981_jpg.jpg)
+
 Start with the median, because it is the cleanest number and it is the one to anchor against.
 
 **Manvel's median home value is $338,700.** The median household income is **$118,808**.[1] That is a median house at roughly 2.8 times the median income — which tells you the buyer here is a two-income household.
@@ -30,6 +32,8 @@ Builders working the community include **Hillwood, Coventry Homes** (with a 60-f
 And the resale side, for comparison: the ACS shows **3,953 owner-occupied households** and **901 renter households** in Manvel, with a **median gross rent of $2,209**.[1]
 
 ## II. Where the Value Is Hiding
+
+![New development in Pearland, in a city that grew from 37,640 residents in 2000 to more than 127,000.](images/is-pearland-good-place__New_Development_Pearland_Texas_16259757201_jpg.jpg)
 
 Here is the structural insight, and it comes straight out of the housing-age data.
 
@@ -54,6 +58,8 @@ The practical read for a buyer: **the newest homes are the most predictable, and
 
 
 ## III. The Numbers Behind the Market
+
+![A Brazoria County subdivision, approved through the county's own development process.](images/manvel-county__Chenango_Ranch_TX_jpg.jpg)
 
 | Metric | Manvel | Iowa Colony | Pearland |
 |---|---|---|---|
@@ -109,21 +115,6 @@ Three local factors that a national listing site will not tell you:
 > It is the 5-minute guide to what is opening, happening and worth knowing along the 288 corridor. Get on the list and the first issue lands in your inbox.
 >
 > [**Get on the list**](https://the288localnews.beehiiv.com/subscribe)
-
-
-![Pearland, Texas, in the Houston–The Woodlands–Sugar Land metroplex.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/where-is-pearland__New_Development_Pearland_Texas_16259755981_jpg.jpg)
-
-*Pearland, Texas, in the Houston–The Woodlands–Sugar Land metroplex.*
-
-
-![New development in Pearland, in a city that grew from 37,640 residents in 2000 to more than 127,000.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/is-pearland-good-place__New_Development_Pearland_Texas_16259757201_jpg.jpg)
-
-*New development in Pearland, in a city that grew from 37,640 residents in 2000 to more than 127,000.*
-
-
-![A Brazoria County subdivision, approved through the county's own development process.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/manvel-county__Chenango_Ranch_TX_jpg.jpg)
-
-*A Brazoria County subdivision, approved through the county's own development process.*
 
 ---
 

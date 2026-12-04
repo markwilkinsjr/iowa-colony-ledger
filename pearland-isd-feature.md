@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. From One Room to Twenty-Three Campuses
 
+![Pearland High School marching band. The campus is the district's largest, with 3,386 students.](images/pearland-isd__Pearland_High_School_band_at_2024_South_Houston_Bands_o.jpg)
+
 The district's own history page is worth reading start to finish, because it explains the scale.
 
 **In 1894**, the year Pearland itself was founded, the first Pearland school was **a one-room wooden structure with a wood-burning stove and 23 students taught by Miss Nannie Rogers**.[1]
@@ -41,6 +43,8 @@ The 288 Local covers new communities, price moves and city decisions along the c
 :::
 
 ## II. The Enrollment, Exactly
+
+![Pearland ISD's Education Support Center — part of the administrative build-out behind a 23-campus district.](images/pearland-isd__Pearland_ISD_Education_Support_Center_jpg.jpg)
 
 The district publishes a campus-by-campus enrollment report. The most recent one is dated **January 7, 2026**, and it is the single most useful document for anyone moving into Pearland.[2]
 
@@ -68,6 +72,8 @@ Read that table twice. **Three of the top four campuses are high schools.** Pear
 **Pearland ISD serves most of the city of Pearland, the city of Brookside Village, and unincorporated areas** in the surrounding region.[4]
 
 ## III. The Tax Rate That Keeps Going Down
+
+![Pearland Town Center, one of the anchors of the largest city on the 288.](images/is-pearland-good-place__Pearland_Town_Center_jpg.jpg)
 
 This is the number that makes Pearland ISD unusual, and it comes from the district's own financial transparency page.[5]
 

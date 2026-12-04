@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. The Three-County City
 
+![Pearland Town Center, one of the anchors of the largest city on the 288.](images/is-pearland-good-place__Pearland_Town_Center_jpg.jpg)
+
 This is the fact that makes Pearland different from every other city on the 288.
 
 Pearland's growth took it across county lines. The city now sits in **Brazoria County, Fort Bend County and Harris County**.[1] It is the only Texas city we know of that is in three counties simultaneously — the practical result of annexing land outward from a small 1894 railroad town into the fastest-growing part of the Houston region.
@@ -60,6 +62,8 @@ The 288 Local covers new communities, price moves and city decisions along the c
 
 ## III. The School District Map Inside the City
 
+![City Hall of Pearland, Texas — the administration serving a city that spans three counties.](images/where-is-pearland__Pearlandcityhallcellph_jpg.jpg)
+
 Here is the part of Pearland's geography that is hardest to explain and easiest to get wrong.
 
 **Pearland ISD** serves most of the city of Pearland, the city of Brookside Village, and unincorporated areas in the region.[2] **Fort Bend ISD** covers the parts of Pearland that grew east and south into Fort Bend County. **Alvin ISD** covers the western and southern edges, where Pearland meets [Iowa Colony](index.html) and [Manvel](manvel.html).
@@ -78,7 +82,9 @@ Here is the part of Pearland's geography that is hardest to explain and easiest 
 
 **If you are moving to Pearland with school-age children, the zoning map is the first document to pull, before the floor plan and before the price.** It is the one boundary that determines which of three school systems your address falls into, and no mailing address will tell you.
 
-## III. The Roads
+## IV. The Roads
+
+![Pearland, Texas, in the Houston–The Woodlands–Sugar Land metroplex.](images/where-is-pearland__New_Development_Pearland_Texas_16259755981_jpg.jpg)
 
 **SH 288** is the eastern edge of Pearland and the reason the city exists in its current shape — it is the Houston-Brazoria County corridor, and everything in Pearland's eastern half is oriented to it. The **288 frontage** also produced the biggest retail node in the region: the Weitzman Group's **Crossing at 288**, a **500,000-square-foot** center in Pearland anchoring **Walmart, Best Buy, JCPenney and Old Navy**.[5]
 
@@ -90,7 +96,7 @@ Here is the part of Pearland's geography that is hardest to explain and easiest 
 
 **The Port of Houston** and the Houston Ship Channel are the other fact that shapes Pearland's economy and its identity — the city's name comes from the pear orchards that once lined the rail line, but its modern growth is tied to the petrochemical and port economy of the upper Texas Gulf Coast.[8]
 
-## IV. The Flood Question Nobody Asks
+## V. The Flood Question Nobody Asks
 
 Here is the thing about Pearland that is genuinely important and rarely stated plainly.
 
@@ -100,7 +106,7 @@ The city's history is punctuated by water. The district's own history records th
 
 **Flood risk is a real, documented fact of Pearland ownership.** A buyer should ask for the FEMA flood zone determination on the specific parcel and check the current map, not rely on a general impression.
 
-## V. The Plain Answer, Again
+## VI. The Plain Answer, Again
 
 **Pearland, Texas. Brazoria, Fort Bend and Harris counties. 29.5557° N, 95.2860° W. Founded September 26, 1894. 48.84 square miles. 133,100 people inside the city limits, 160,400 in the area, up from 37,640 in 2000.**
 

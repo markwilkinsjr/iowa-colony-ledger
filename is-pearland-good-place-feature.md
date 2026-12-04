@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. The Case For
 
+![Pearland Town Center, one of the anchors of the largest city on the 288.](images/is-pearland-good-place__Pearland_Town_Center_jpg.jpg)
+
 **It is a real city with real scale.** Population inside the city limits is **133,100** as of January 1, 2025, with **27,300** more in the extra-territorial jurisdiction — **160,400 total**.[1] The 2020 Census counted **125,828**, and the ACS 2024 five-year release counts **127,514**.[1][2] That is not a suburb. That is the biggest city on the 288.
 
 **It grew fast and it kept the growth.** City-limits population went from **37,640 in 2000** to **125,828 in 2020** — nearly quadrupling.[1] And unlike [Manvel](manvel.html), where the difference between the city limits and the wider area is roughly 6,000 people, Pearland's ETJ population barely moved while the city's tripled. **Pearland annexed its growth.** That means the city's tax base, its police department and its services all grew with the population.
@@ -52,6 +54,8 @@ This city has a flood history. The district's own records describe the **Septemb
 
 ## III. What the Jobs Actually Look Like
 
+![Containers at the Port of Houston — the Gulf Coast economy behind Pearland's household incomes.](images/is-pearland-good-place__Containers_at_Port_of_Houston_Houston_Texas_LCCN2011630.jpg)
+
 Livability is downstream of the labor market, and Pearland's is unusual in a specific way: **a large share of its workers do not leave the city.**
 
 **9,197 Pearland residents work from home** — out of 64,009 total commuters, that is more than 14%.[2] For context: Manvel's figure is **872**, and Iowa Colony's is **1,146**.[9][11] On a per-capita basis Pearland has roughly three times the home-working rate of the other two cities.
@@ -66,7 +70,9 @@ That is not a lifestyle choice. It is a product of what the employment base is. 
 
 **That is the real difference between the two, and it is invisible in the median-income numbers, which are nearly identical — $118,808 and $118,842.** Same income, two completely different engines.
 
-## III. The Comparison
+## IV. The Comparison
+
+![New development in Pearland, in a city that grew from 37,640 residents in 2000 to more than 127,000.](images/is-pearland-good-place__New_Development_Pearland_Texas_16259757201_jpg.jpg)
 
 | | **Pearland** | **Manvel** | **Iowa Colony** |
 |---|---|---|---|
@@ -88,7 +94,7 @@ Source: U.S. Census Bureau ACS 2024 five-year release.[2][9][11]
 
 **Read the new-construction line.** Manvel is 24.8% new housing. Iowa Colony is 15.9%. Pearland is 2.2%. **Pearland is a mature housing stock in a fast-growing city**, which means values are established rather than speculative, and it means you should expect less to choose from and less lottery in the resale market.
 
-## IV. Who Pearland Is Right For
+## V. Who Pearland Is Right For
 
 **Pearland is right for you if** you want a real city with real amenities and a school district that is investing heavily while cutting your tax bill, and you accept a 25-minute commute to downtown. It is the best version of "big enough to matter, small enough to know" available on this corridor.
 

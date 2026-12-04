@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. The Short Answer
 
+![Early site preparation at a construction site — the step that comes before a foundation, a permit and a framed house.](images/build-your-own-manvel__1101_site_prep_2_jpg.jpg)
+
 **You can build a house in Manvel, Texas. But you cannot skip the permits.**
 
 The city's code of ordinances is explicit. **Chapter 17, Article II covers Building Permits**, and **Section 17-27 is titled "Permit required."**[1] The rule reads: no building permit shall be issued for any building or structure without... — in other words, the permit comes first, and it comes from the city.
@@ -29,6 +31,8 @@ That is the single most important fact for anyone who wants to build here, and i
 What that means practically: if you are an owner-builder, you are still going through plan review, permit issuance, and inspections, and the city still issues the **certificate of occupancy** at the end. You save the general contractor's markup. You do not save the city's involvement.
 
 ## II. The Lot Rules
+
+![Beginning stages of construction in a growing residential area.](images/build-your-own-manvel__Beginning_stages_of_construction_The_Crossroads_at_Inde.jpg)
 
 The zoning that matters is the **single-family residential district**, codified at **Section 77-28** of Manvel's code.[2]
 
@@ -51,6 +55,8 @@ The 288 Local covers new communities, price moves and city decisions along the c
 :::
 
 ## III. The Tax and Fee Side
+
+![E.C. Mason Elementary School on School Road — one of the town's original public school buildings.](images/where-is-manvel__Alvin_ISD_Mason_Elementary_School_jpg.jpg)
 
 The money side of building in Manvel is unusually legible because the city publishes its own worksheet.
 

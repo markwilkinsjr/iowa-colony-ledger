@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. The Coordinates and the County
 
+![State Highway 288 in Manvel, Texas — the north-south spine of the corridor.](images/where-is-manvel__Texas_State_Highway_288_Manvel_Texas_16075440589_jpg.jpg)
+
 Manvel is an incorporated city in **Brazoria County, Texas**, sitting at **29.4882° north, 95.3694° west**.[1] That places it roughly **20 miles south of downtown Houston** — the figure the city itself uses for its retail district's positioning.[2]
 
 For the county question specifically: Manvel is in **Brazoria County**, which is what [what county is Manvel in](manvel-county.html) is about in detail. The short version — Brazoria County, north-central, bounded by Fort Bend to the west, Harris to the north, and the Gulf to the southeast.
@@ -27,6 +29,8 @@ For the county question specifically: Manvel is in **Brazoria County**, which is
 The city covers **27.4 square miles of land**, at **16 meters (52 feet) elevation**.[1] It was founded in **1877** and incorporated as a home rule city.[1]
 
 ## II. The Highways
+
+![Manvel Junior High School, at 7302 McCoy Road in the city.](images/where-is-manvel__Alvin_ISD_Manvel_JHS_jpg.jpg)
 
 Three roads do the work.
 
@@ -68,6 +72,8 @@ So when you read that a town's population "doubled," ask which boundary you are 
 
 ## IV. What You Will Actually Find There
 
+![E.C. Mason Elementary School on School Road — one of the town's original public school buildings.](images/where-is-manvel__Alvin_ISD_Mason_Elementary_School_jpg.jpg)
+
 Manvel is small, and the civic infrastructure reflects that in a way that is worth knowing before you move.
 
 **The police department is a city department, not a sheriff's deputy.** The **Manvel Police Department**, established in **1991**, operates from **19701 Morris Avenue**, with a Criminal Justice Center at **6605 North Masters**.[5] It runs a Community Watch program with its own guide, a Crime Prevention Tips page, a Community Safe Guide, a Crime Stoppers line, camera registration for alarm systems, and an open records request process.[5]
@@ -80,7 +86,7 @@ Manvel is small, and the civic infrastructure reflects that in a way that is wor
 
 **Put it together and Manvel is: a 14,758-person city with a 20,699-person area, one new high school in a 252-square-mile district, its own police department, its own tax rate, and a million-square-foot retail node under construction at its main intersection.** That is what you are driving to.
 
-## IV. Getting There, and What It Feels Like
+## V. Getting There, and What It Feels Like
 
 **From downtown Houston:** about **20 miles south** — that is the figure Manvel Town Center's own release uses for the trip.[2] In practice, expect roughly **half an hour in light traffic on SH 288**, and considerably less on a Sunday morning.
 
@@ -92,7 +98,7 @@ The commuter pattern in the data confirms the geometry. Of Manvel's **7,401** wo
 
 **That is the profile of a highway commuter city with families in it** — not a college town, not a retirement destination, not a warehouse district. It is a place people live because they work in Houston and the mortgage math works better here.
 
-## V. The Coordinates, Once More
+## VI. The Coordinates, Once More
 
 If you want the short version:
 

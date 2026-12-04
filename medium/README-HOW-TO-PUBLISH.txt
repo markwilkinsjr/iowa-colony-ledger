@@ -31,21 +31,21 @@ and drag the images in by hand.
 
 ARTICLES
 ----------------------------------------------------------------------
-  BUILD-YOUR-OWN-MANVEL              1492 words   3 images
-  CANTERRA-CREEK                     1721 words   2 images
-  IOWA-COLONY                        1663 words   3 images
-  IS-MANVEL-GOOD-PLACE               1952 words   3 images
-  IS-MANVEL-SAFE                     1496 words   3 images
-  IS-PEARLAND-GOOD-PLACE             1813 words   3 images
-  MANVEL-COUNTY                      1719 words   3 images
-  MANVEL-TX                          1489 words   3 images
-  MANVEL-HIGH-SCHOOL                 1656 words   3 images
-  HOMES-FOR-SALE-MANVEL              1552 words   3 images
-  JESUS-MANVEL                       1598 words   3 images
-  MANVEL-TOWN-CENTER                 1571 words   3 images
-  NEW-HOMES-IOWA-COLONY              1623 words   3 images
-  PEARLAND-ISD                       1558 words   3 images
-  PEARLAND-TO-HOUSTON                1597 words   3 images
-  POMONA-MANVEL                      1567 words   3 images
-  WHERE-IS-MANVEL                    1526 words   3 images
-  WHERE-IS-PEARLAND                  1593 words   3 images
+  BUILD-YOUR-OWN-MANVEL              1446 words   3 images
+  CANTERRA-CREEK                     1697 words   2 images
+  IOWA-COLONY                        1625 words   3 images
+  IS-MANVEL-GOOD-PLACE               1912 words   3 images
+  IS-MANVEL-SAFE                     1453 words   3 images
+  IS-PEARLAND-GOOD-PLACE             1766 words   3 images
+  MANVEL-COUNTY                      1672 words   3 images
+  MANVEL-TX                          1446 words   3 images
+  MANVEL-HIGH-SCHOOL                 1612 words   3 images
+  HOMES-FOR-SALE-MANVEL              1515 words   3 images
+  JESUS-MANVEL                       1551 words   3 images
+  MANVEL-TOWN-CENTER                 1530 words   3 images
+  NEW-HOMES-IOWA-COLONY              1579 words   3 images
+  PEARLAND-ISD                       1515 words   3 images
+  PEARLAND-TO-HOUSTON                1556 words   3 images
+  POMONA-MANVEL                      1518 words   3 images
+  WHERE-IS-MANVEL                    1486 words   3 images
+  WHERE-IS-PEARLAND                  1556 words   3 images

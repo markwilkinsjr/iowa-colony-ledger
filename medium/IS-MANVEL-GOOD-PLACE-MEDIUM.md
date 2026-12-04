@@ -5,12 +5,10 @@
 *Mark Wilkins · Deal Making 10,000 Residual · December 4, 2026*
 
 ## I. The Case For
-![State Highway 288 at Manvel. The commute is the central trade-off in any decision to live here.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/is-manvel-good-place__Texas_State_Highway_288_Manvel_Texas_16259752661_jpg.jpg)
-
-*State Highway 288 at Manvel. The commute is the central trade-off in any decision to live here.*
-
 
 > **Same income, two completely different engines.**
+
+![State Highway 288 at Manvel. The commute is the central trade-off in any decision to live here.](images/is-manvel-good-place__Texas_State_Highway_288_Manvel_Texas_16259752661_jpg.jpg)
 
 Start with the numbers that families actually shop on.
 
@@ -25,10 +23,8 @@ Start with the numbers that families actually shop on.
 **And the shopping is arriving.** Manvel Town Center puts an **H-E-B of 108,000 square feet** and an announced **Lowe's of 107,135 square feet plus a 34,442-square-foot garden** on the SH 288 and SH 6 intersection, with more than **6,600 feet of frontage** and a plan for over a million square feet eventually.[4]
 
 ## II. The Case Against
-![J.B. Hensler College and Career Academy in Manvel, part of the district serving 4,900 students.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/is-manvel-good-place__Alvin_ISD_Hensler_Academy_jpg.jpg)
 
-*J.B. Hensler College and Career Academy in Manvel, part of the district serving 4,900 students.*
-
+![J.B. Hensler College and Career Academy in Manvel, part of the district serving 4,900 students.](images/is-manvel-good-place__Alvin_ISD_Hensler_Academy_jpg.jpg)
 
 Now the other side, and it is not smaller.
 
@@ -49,6 +45,8 @@ Now the other side, and it is not smaller.
 
 
 ## III. The Comparison That Decides It
+
+![Pearland, Texas, in the Houston–The Woodlands–Sugar Land metroplex.](images/where-is-pearland__New_Development_Pearland_Texas_16259755981_jpg.jpg)
 
 The most useful way to evaluate Manvel is not against Houston. It is against the two cities ten minutes away.
 
@@ -95,7 +93,7 @@ That is not a flaw in the data. It is a fact about the city, and it is exactly w
 
 **And the number that says the most about this city's stability is not the crime index. It is that 3,953 of 4,854 households — 81% — own their home, and the median resident has been here long enough to know which block is which.**
 
-## IV. Who Manvel Is Right For
+## V. Who Manvel Is Right For
 
 **Manvel is right for you if** you are a two-income family buying your first or second house, you want new construction without paying Iowa Colony's price, you value a settled community with high ownership and big households over big-city nightlife, and you accept a 30-to-40-minute commute for it.
 
@@ -117,11 +115,6 @@ The price difference is the clearest argument. A Manvel home at the median costs
 > It is the 5-minute guide to what is opening, happening and worth knowing along the 288 corridor. Get on the list and the first issue lands in your inbox.
 >
 > [**Get on the list**](https://the288localnews.beehiiv.com/subscribe)
-
-
-![Pearland, Texas, in the Houston–The Woodlands–Sugar Land metroplex.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/where-is-pearland__New_Development_Pearland_Texas_16259755981_jpg.jpg)
-
-*Pearland, Texas, in the Houston–The Woodlands–Sugar Land metroplex.*
 
 ---
 

@@ -17,10 +17,10 @@ The name is what locals notice first. **Canterra** is Texas limestone, the cream
 It works if you know the map. On the master plan the name resolves: the community is threaded by the **Chocolate Bayou**, the green ribbon of waterway draining northern Brazoria County toward the Gulf. Canterra Creek is limestone country and bayou country at once, and the developers put both in the name.[4]
 
 ## II. The Plan on the Wall
-![The Canterra Creek master plan — 380 acres bounded by Bullard Parkway, Karsten Boulevard and Cedar Rapids Parkway.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/Canterra_Creek_master_plan.png)
 
-*The Canterra Creek master plan — 380 acres bounded by Bullard Parkway, Karsten Boulevard and Cedar Rapids Parkway.*
+![The resort-style pool at Canterra Creek.](images/Canterra_Creek_pool.jpg)
 
+![The Canterra Creek master plan — 380 acres bounded by Bullard Parkway, Karsten Boulevard and Cedar Rapids Parkway.](images/Canterra_Creek_master_plan.png)
 
 The master plan is a single 24-by-36 display board, and it shows how a 380-acre project actually gets built.[4]
 
@@ -118,11 +118,6 @@ The honest answer from the master plan board is that the plan outlives the peopl
 > It is the 5-minute guide to what is opening, happening and worth knowing along the 288 corridor. Get on the list and the first issue lands in your inbox.
 >
 > [**Get on the list**](https://the288localnews.beehiiv.com/subscribe)
-
-
-![The resort-style pool at Canterra Creek.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/Canterra_Creek_pool.jpg)
-
-*The resort-style pool at Canterra Creek.*
 
 ---
 

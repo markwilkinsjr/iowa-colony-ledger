@@ -32,6 +32,10 @@ It works if you know the map. On the master plan the name resolves: the communit
 
 ## II. The Plan on the Wall
 
+![The resort-style pool at Canterra Creek.](images/Canterra_Creek_pool.jpg)
+
+![The Canterra Creek master plan — 380 acres bounded by Bullard Parkway, Karsten Boulevard and Cedar Rapids Parkway.](images/Canterra_Creek_master_plan.png)
+
 The master plan is a single 24-by-36 display board, and it shows how a 380-acre project actually gets built.[4]
 
 Three roads bound it: **Bullard Parkway** to the north, **Karsten Boulevard** to the east, and **Cedar Rapids Parkway** along the southern edge. The plan runs long and narrow, roughly a mile and a half north to south, with lots filling in around a series of lakes and the bayou itself.

@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. The Search Result That Is Not in Texas
 
+![A church in Brazoria County. The two Manvel congregations both sit on Masters Road.](images/manvel-jesus__Sandy_Point_TX_Bible_Church_JPG.jpg)
+
 Let's start with the correction, because it is the most useful thing on this page.
 
 **Iglesia de Dios Jesús el Arca** describes itself as "a vibrant bilingual church that fosters a close-knit Christian community." It has served its community for **more than 16 years**. It runs men's Bible studies, a Friday night service, and a full slate of ministries. It has a declaration of faith, a mission statement in both English and Spanish, and a contact form for prayer requests.[1]
@@ -33,6 +35,8 @@ So if you searched that phrase and got that church, nothing went wrong with your
 **If you are looking for a Jesus-named church in Manvel, Texas, the answer is below.**
 
 ## II. The Churches Actually in Manvel
+
+![A church near the Houston Galleria. Most Manvel worshippers drive to Houston or Pearland for a larger congregation.](images/manvel-jesus__Berachah_Church_Houston_JPG.jpg)
 
 Manvel is a small city — the ACS 2024 five-year release counts **14,758 residents inside the city limits** with **4,854 households**.[2] The 2020 Census counted 9,992, and the Census Bureau's current estimate is 20,699.[3] It is a town, not a city of churches. It has a handful of congregations, and they are easy to name.
 
@@ -56,6 +60,8 @@ The 288 Local covers new communities, price moves and city decisions along the c
 :::
 
 ## III. The Other Thing You Should Know
+
+![J.B. Hensler College and Career Academy in Manvel, part of the district serving 4,900 students.](images/is-manvel-good-place__Alvin_ISD_Hensler_Academy_jpg.jpg)
 
 Here is the search term that actually belongs in a Manvel church search: **Manvel is a two-church town attached to a large school district.**
 
@@ -81,7 +87,7 @@ The city is clearly trying. It runs a **Community Watch** program with its own g
 
 **That trade is the whole Manvel proposition, and it is the trade [Iowa Colony](index.html) makes at a different price point.**
 
-## IV. How to Actually Find a Church in Manvel
+## V. How to Actually Find a Church in Manvel
 
 Here is the practical version, because the search term is a poor compass:
 

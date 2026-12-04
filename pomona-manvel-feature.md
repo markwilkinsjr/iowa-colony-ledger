@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. A Thousand Acres Named After a Goddess of Fruit
 
+![Pomona Elementary School in Manvel, opened to serve the Hillwood community.](images/pomona-manvel__Alvin_ISD_Pomona_Elementary_School_jpg.jpg)
+
 **Pomona covers 1,000 acres** and is described by HAR.com as a master-planned community in Manvel, Texas.[2] The name comes straight out of classical mythology — Pomona is the Roman goddess of fruit trees, gardens and abundance, and the name fits the pitch.
 
 Hillwood's own description of the place is worth reading for what it reveals about who lives there:
@@ -31,6 +33,8 @@ That is a specific pitch — front porches, streetlights, neighbors who stop —
 The community sits in the city of Manvel, off the Highway 288 corridor, and bills itself as being "just far enough from the hustle and bustle of the city, but just close enough to everything you need."[1] The official site points to **Texas Medical Center, Houston Hobby Airport, and Pearland Town Center** as the nearby anchors.[1]
 
 ## II. What Is Actually for Sale
+
+![Dr. James "Red" Duke Elementary School on Magnolia Street in Manvel — the newest Alvin ISD campus in the city.](images/pomona-manvel__Alvin_ISD_Red_Duke_Elementary_School_jpg.jpg)
 
 The community's own site breaks its inventory into four price bands:[1]
 
@@ -48,6 +52,8 @@ Pomona is priced at the **Manvel median, not the Iowa Colony median**. That is t
 Multiple builders are working the community, including **Hillwood, Coventry Homes and Highland Homes**.[4][5][6] Coventry's offerings include a **60-foot** home series.[6] Highland Homes is marketing directly to buyers looking for new-build inventory in the [Pomona](pomona-manvel.html) section.[5]
 
 ## III. The Builders and the Lots
+
+![New development in Pearland, in a city that grew from 37,640 residents in 2000 to more than 127,000.](images/is-pearland-good-place__New_Development_Pearland_Texas_16259757201_jpg.jpg)
 
 Three builders are working Pomona today, and they are not interchangeable.
 
@@ -67,7 +73,7 @@ That is a useful convergence to notice. **The new construction product and the c
 
 **And the price spread inside Pomona is wide enough to matter.** The community publishes four bands, from the $250s to the $599,999 top.[1] That is a 140%-plus spread inside one community — the $250,000 entry home and the $599,999 home are in the same development, under the same school district, paying the same tax rate. **What changes between them is lot size, elevation, and how close you are to the amenity center.**
 
-## III. The Final Chapter
+## IV. The Final Chapter
 
 Here is the phrase that should catch a buyer, and it is the community's own:
 
@@ -85,7 +91,7 @@ The 288 Local covers new communities, price moves and city decisions along the c
 [Subscribe free](https://the288localnews.beehiiv.com/subscribe)
 :::
 
-## IV. The Amenity List
+## V. The Amenity List
 
 The community's own site describes the amenities as "as beautiful as they are intentional," starting with the recreation center known as **The Backyard**, plus **Camp Pomona**, resort-style pools, trails, parks and fishing piers.[1]
 
@@ -95,7 +101,7 @@ One amenity gets its own heading on the site — the **practical** one. The comm
 
 And the location is not isolated. Manvel itself is a short drive from the **Manvel Town Center](manvel-town-center.html) at SH 288 and SH 6** — a regional-draw retail district with a **108,000-square-foot H-E-B** and a **107,135-square-foot Lowe's** announced as its newest anchor.[7] A community whose stated retail anchors are Pearland and the Manvel center is not short on either.
 
-## V. Why the Name Is Hard to Place
+## VI. Why the Name Is Hard to Place
 
 Search for Pomona and Texas and you get a lot of nothing: Pomona, California; Pomona, New Jersey; the Pomona Valley in Los Angeles County; the old Pomona, a California city that was absorbed by Los Angeles in a 1975 consolidation.
 

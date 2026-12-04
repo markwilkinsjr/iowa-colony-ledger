@@ -5,12 +5,10 @@
 *Mark Wilkins · Deal Making 10,000 Residual · December 4, 2026*
 
 ## I. Why the Answer Varies
-![Downtown Houston at night — roughly 24 road miles from Pearland.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/pearland-to-houston__Downtown_Houston_Skyline_Night_JPG.jpg)
-
-*Downtown Houston at night — roughly 24 road miles from Pearland.*
-
 
 > **About 24 miles on paper, about 15 miles in a straight line, and about half an hour if you plan your day around it.**
+
+![Downtown Houston at night — roughly 24 road miles from Pearland.](images/pearland-to-houston__Downtown_Houston_Skyline_Night_JPG.jpg)
 
 Before the numbers, the reason — because it explains the numbers.
 
@@ -33,10 +31,8 @@ Those are not contradictory measurements. They are the same road network measure
 
 
 ## II. The Distance Table
-![Aerial view of William P. Hobby Airport, the closer of Houston's two commercial airports to Pearland.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/pearland-to-houston__HobbyAirportAerial01_JPG.jpg)
 
-*Aerial view of William P. Hobby Airport, the closer of Houston's two commercial airports to Pearland.*
-
+![Aerial view of William P. Hobby Airport, the closer of Houston's two commercial airports to Pearland.](images/pearland-to-houston__HobbyAirportAerial01_JPG.jpg)
 
 | From Pearland | Distance | Time | Source |
 |---|---|---|---|
@@ -69,7 +65,7 @@ And the number that matters just as much is **310** — public transportation co
 
 The mile figures above are a snapshot of a road network, not of your commute. Three variables change the number more than the distance does.
 
-**Direction.** The 288 corridor carries a strong directional peak into Houston in the morning and out of Houston in the evening. **A 24-mile trip at 6:30 a.m. and the same 24 miles at 5:30 p.m. are not the same 31 minutes** — the second is the harder one, and it is the one most commuters actually drive.[9] Published distance tables measure the network, not the peak.
+**Direction.** The 288 corridor carries a strong directional peak into Houston in the morning and out of Houston in the evening. **A 24-mile trip at 6:30 a.m. and the same 24 miles at 5:30 p.m. are not the same 31 minutes** — the second is the harder one, and it is the one most commuters actually drive.[8] Published distance tables measure the network, not the peak.
 
 **Time of day.** Off-peak, the straight-line-to-road ratio looks efficient: 15 miles as the crow flies, 24 miles by road, roughly half an hour.[1][3] In the peak, that half hour becomes forty minutes or more, and the trip stops being a number and becomes a schedule.
 
@@ -79,11 +75,9 @@ The mile figures above are a snapshot of a road network, not of your commute. Th
 
 **Which is why "how far is Pearland from Houston" has three different right answers:** about 24 miles on paper, about 15 miles in a straight line, and "about half an hour if you plan your day around it."
 
-## IV. The Driving Reality
-![Houston's industrial panorama and the Port of Houston, part of the economy Pearland's commuters serve.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/pearland-to-houston__Houston_Industrial_panorama_and_Port_of_Houston_Texas_L.jpg)
+## V. The Driving Reality
 
-*Houston's industrial panorama and the Port of Houston, part of the economy Pearland's commuters serve.*
-
+![Houston's industrial panorama and the Port of Houston, part of the economy Pearland's commuters serve.](images/pearland-to-houston__Houston_Industrial_panorama_and_Port_of_Houston_Texas_L.jpg)
 
 Three things a distance table will not tell you, and all three are on the 288.
 
@@ -91,11 +85,11 @@ Three things a distance table will not tell you, and all three are on the 288.
 
 **The direction of travel matters more than the distance.** Pearland-to-Houston in the morning is the wrong direction for the traffic; Houston-to-Pearland in the evening is worse. A 24-mile commute at 6:30 a.m. and a 24-mile commute at 5:30 p.m. are not the same 31 minutes.
 
-**The nearest airport is Hobby.** Houston Hobby Airport is the closer of the two commercial airports to Pearland, and the community marketing across this corridor names **Hobby, Texas Medical Center and Pearland Town Center** together as the practical anchors for a Pearland address.[8] George Bush Intercontinental is the farther one, on the north side of Houston.
+**The nearest airport is Hobby.** Houston Hobby Airport is the closer of the two commercial airports to Pearland, and the community marketing across this corridor names **Hobby, Texas Medical Center and Pearland Town Center** together as the practical anchors for a Pearland address.[9] George Bush Intercontinental is the farther one, on the north side of Houston.
 
 For reference, the Manvel Town Center release puts Manvel at **20 miles south of Downtown Houston** and describes a five-mile trade area of **more than 102,000 residents in over 32,000 households**.[5] That trade area is the commuter catchment, and it overlaps Pearland's own northern neighborhoods.
 
-## V. The Bottom Line
+## VI. The Bottom Line
 
 **Pearland to downtown Houston is roughly 24 miles and about half an hour in light traffic** — give or take several miles depending on the exact destination and the route.[1]
 
@@ -103,7 +97,7 @@ For reference, the Manvel Town Center release puts Manvel at **20 miles south of
 
 **Expect the trip to take longer than the table says if you are driving SH 288 in the peak direction**, and expect a meaningful share of Pearland's households — more than 9,200 commuters — to have solved it by working from home.[6]
 
-**And that is the honest answer to "how far is Pearland from Houston": it is close enough to be a daily commute, which is exactly why the city's population quadrupled between 2000 and 2020** — from 37,640 to 125,828 inside the city limits.[9]
+**And that is the honest answer to "how far is Pearland from Houston": it is close enough to be a daily commute, which is exactly why the city's population quadrupled between 2000 and 2020** — from 37,640 to 125,828 inside the city limits.[8]
 
 If you are weighing the drive from the other end of the corridor, where Pearland is covers the geography, is Pearland a good place to live covers the trade-offs, and Pearland ISD covers the part of the decision that happens before the first day of school.
 
@@ -119,6 +113,9 @@ If you are weighing the drive from the other end of the corridor, where Pearland
 > It is the 5-minute guide to what is opening, happening and worth knowing along the 288 corridor. Get on the list and the first issue lands in your inbox.
 >
 > [**Get on the list**](https://the288localnews.beehiiv.com/subscribe)
+
+
+---
 
 ---
 

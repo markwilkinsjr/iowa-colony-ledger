@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. The Honest Starting Point
 
+![The Brazoria County Courthouse in Angleton — the county seat that serves Manvel.](images/is-manvel-safe__Angleton_TX_Brazoria_county_courhouse_DSC_6277_ad_JPG.jpg)
+
 Here is the thing to understand about crime statistics in a place like Manvel: **the city's own structure is the first fact.**
 
 **Manvel Police Department** was established in **1991** and operates from **19701 Morris Avenue, Manvel, Texas 77578**, with the phone at 281-489-1212 and the email at info@manvelpd.org. The department also runs a **Criminal Justice Center** at **6605 North Masters**.[1]
@@ -31,6 +33,8 @@ That last one is worth noting. A department that publishes racial profiling repo
 It is also the reason we can talk about this at all: the data exists, it is public, and it is comparable across agencies that report the same way.
 
 ## II. What the Third-Party Numbers Say
+
+![Law enforcement in the Houston region. Manvel has its own police department, established in 1991.](images/is-manvel-safe__1200JailHoustonTX_JPG.jpg)
 
 The independent trackers that compile police-reported data for cities across Texas produce the same general picture for Manvel.
 
@@ -49,6 +53,8 @@ The 288 Local covers new communities, price moves and city decisions along the c
 :::
 
 ## III. The Federal Numbers, and Why They Lag
+
+![J.B. Hensler College and Career Academy in Manvel, part of the district serving 4,900 students.](images/is-manvel-good-place__Alvin_ISD_Hensler_Academy_jpg.jpg)
 
 For agencies that report to the FBI's Uniform Crime Reporting program, Manvel's data is compiled as part of the **mid-size municipal band**.[5]
 

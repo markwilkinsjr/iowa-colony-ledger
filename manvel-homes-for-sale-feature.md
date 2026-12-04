@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. The Price Bands That Actually Exist
 
+![Pearland, Texas, in the Houston–The Woodlands–Sugar Land metroplex.](images/where-is-pearland__New_Development_Pearland_Texas_16259755981_jpg.jpg)
+
 Start with the median, because it is the cleanest number and it is the one to anchor against.
 
 **Manvel's median home value is $338,700.** The median household income is **$118,808**.[1] That is a median house at roughly 2.8 times the median income — which tells you the buyer here is a two-income household.
@@ -43,6 +45,8 @@ And the resale side, for comparison: the ACS shows **3,953 owner-occupied househ
 
 ## II. Where the Value Is Hiding
 
+![New development in Pearland, in a city that grew from 37,640 residents in 2000 to more than 127,000.](images/is-pearland-good-place__New_Development_Pearland_Texas_16259757201_jpg.jpg)
+
 Here is the structural insight, and it comes straight out of the housing-age data.
 
 **1,311 of Manvel's 5,283 housing units were built in 2020 or later**, and the median year built is 1983.[1] That combination is unusual. It means Manvel is not an old town with a new subdivision — it is an old town with a very large new edge.
@@ -64,6 +68,8 @@ The 288 Local covers new communities, price moves and city decisions along the c
 :::
 
 ## III. The Numbers Behind the Market
+
+![A Brazoria County subdivision, approved through the county's own development process.](images/manvel-county__Chenango_Ranch_TX_jpg.jpg)
 
 | Metric | Manvel | Iowa Colony | Pearland |
 |---|---|---|---|

@@ -6,6 +6,8 @@
 
 ## I. Twenty-Seven People and a Post Office
 
+![Iowa Colony entrance sign off Highway 6.](images/Iowa_Colony.jpg)
+
 For roughly half a century, Iowa Colony was a place people passed through on the way to somewhere else.
 
 It was founded in **1908 by the Emigration Land Company of Des Moines, Iowa** — Iowans naming a Texas settlement after the state they left. G. I. Huffmann and Robert Beard were the two men it was named for. A post office opened in **1919**, and **rice farming came in 1920**.[1]
@@ -19,6 +21,8 @@ One photograph from **November 2, 1938** captures the town better than any censu
 
 ## II. The Year That Changed Everything
 
+![Climax-Molybdenum drill collar with rough neck and fishtail bit, a piece of the site's working past.](images/Climax-Molybdenum_Iowa_Colony_1938.jpg)
+
 In the 1960s the settlement began to grow vigorously as part of the greater Houston area. It incorporated in **1972**, and the 2010 Census counted **1,170 people**.[1]
 
 Then it crossed a line. In **2020** Iowa Colony passed the **5,000-person threshold** required to seek home rule status, and voters approved the **Home Rule Charter on November 3, 2020**.[1] The city runs in the **council-manager form of government** — a city manager handling daily operations under an elected council.[1][2]
@@ -31,6 +35,8 @@ It's a small operation in the most literal sense: the **city hall, community cen
 Then there was the speed trap. In the early 1990s Iowa Colony gained notoriety as a major one — significant enough that the *Houston Chronicle* ran "Iowa Colony fights image as speed trap" on **April 7, 1991**.[1] The episode had teeth: it was an inspiration for a **Texas statute limiting the profits municipalities could make from speed traps**.[1]
 
 ## III. Who Actually Lives Here Now
+
+![Iowa Colony Junior High School, under construction in June 2024 next to the high school.](images/Alvin_ISD_Iowa_Colony_JHS.jpg)
 
 Here the story turns, because the town that grew isn't the town that was.
 
@@ -119,18 +125,3 @@ Home rule means the budget, the tax rate, the roads and the schools are all deci
 [23] https://mccmeetings.blob.core.usgovcloudapi.net/iowacolotx-pubu/MEET-Packet-83ea17a8c12e4e89ad78f02e1be98895.pdf — City of Iowa Colony P&Z Packet - Nov 7, 2023 (Sterling Lakes North Sec 4-6 plats)
 [24] https://mccmeetings.blob.core.usgovcloudapi.net/iowacolotx-pubu/MEET-Packet-e259e347b956477d9adbfbe210e4f3e5.pdf — City of Iowa Colony P&Z Packet - May 7, 2024 (Sterling Lakes North Sec 7-8, Retail plat)
 [25] https://www.harvest-realestate.com/projects/sterling-lakes-north — Harvest Real Estate - Sterling Lakes North
-
-
-![Iowa Colony entrance sign off Highway 6.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/Iowa_Colony.jpg)
-
-*Iowa Colony entrance sign off Highway 6.*
-
-
-![Climax-Molybdenum drill collar with rough neck and fishtail bit, a piece of the site's working past.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/Climax-Molybdenum_Iowa_Colony_1938.jpg)
-
-*Climax-Molybdenum drill collar with rough neck and fishtail bit, a piece of the site's working past.*
-
-
-![Iowa Colony Junior High School, under construction in June 2024 next to the high school.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/Alvin_ISD_Iowa_Colony_JHS.jpg)
-
-*Iowa Colony Junior High School, under construction in June 2024 next to the high school.*

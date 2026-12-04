@@ -5,12 +5,10 @@
 *Mark Wilkins · Deal Making 10,000 Residual · December 4, 2026*
 
 ## I. The Coordinates and the County
-![State Highway 288 in Manvel, Texas — the north-south spine of the corridor.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/where-is-manvel__Texas_State_Highway_288_Manvel_Texas_16075440589_jpg.jpg)
-
-*State Highway 288 in Manvel, Texas — the north-south spine of the corridor.*
-
 
 > **Manvel is the first town of the 288 corridor, and it is the last one before the highway stops looking like a highway.**
+
+![State Highway 288 in Manvel, Texas — the north-south spine of the corridor.](images/where-is-manvel__Texas_State_Highway_288_Manvel_Texas_16075440589_jpg.jpg)
 
 Manvel is an incorporated city in **Brazoria County, Texas**, sitting at **29.4882° north, 95.3694° west**.[1] That places it roughly **20 miles south of downtown Houston** — the figure the city itself uses for its retail district's positioning.[2]
 
@@ -19,6 +17,8 @@ For the county question specifically: Manvel is in **Brazoria County**, which is
 The city covers **27.4 square miles of land**, at **16 meters (52 feet) elevation**.[1] It was founded in **1877** and incorporated as a home rule city.[1]
 
 ## II. The Highways
+
+![Manvel Junior High School, at 7302 McCoy Road in the city.](images/where-is-manvel__Alvin_ISD_Manvel_JHS_jpg.jpg)
 
 Three roads do the work.
 
@@ -61,10 +61,8 @@ This happens across the 288 corridor because the development is continuous and t
 So when you read that a town's population "doubled," ask which boundary you are measuring against. Manvel's city-limits population grew from 8,154-style numbers to 14,758 in five years. Its metro-area population grew from 9,992 to 20,699. Both are true. The second one is what a school district and a retailer actually plan around.
 
 ## IV. What You Will Actually Find There
-![E.C. Mason Elementary School on School Road — one of the town's original public school buildings.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/where-is-manvel__Alvin_ISD_Mason_Elementary_School_jpg.jpg)
 
-*E.C. Mason Elementary School on School Road — one of the town's original public school buildings.*
-
+![E.C. Mason Elementary School on School Road — one of the town's original public school buildings.](images/where-is-manvel__Alvin_ISD_Mason_Elementary_School_jpg.jpg)
 
 Manvel is small, and the civic infrastructure reflects that in a way that is worth knowing before you move.
 
@@ -78,7 +76,7 @@ Manvel is small, and the civic infrastructure reflects that in a way that is wor
 
 **Put it together and Manvel is: a 14,758-person city with a 20,699-person area, one new high school in a 252-square-mile district, its own police department, its own tax rate, and a million-square-foot retail node under construction at its main intersection.** That is what you are driving to.
 
-## IV. Getting There, and What It Feels Like
+## V. Getting There, and What It Feels Like
 
 **From downtown Houston:** about **20 miles south** — that is the figure Manvel Town Center's own release uses for the trip.[2] In practice, expect roughly **half an hour in light traffic on SH 288**, and considerably less on a Sunday morning.
 
@@ -90,7 +88,7 @@ The commuter pattern in the data confirms the geometry. Of Manvel's **7,401** wo
 
 **That is the profile of a highway commuter city with families in it** — not a college town, not a retirement destination, not a warehouse district. It is a place people live because they work in Houston and the mortgage math works better here.
 
-## V. The Coordinates, Once More
+## VI. The Coordinates, Once More
 
 If you want the short version:
 
@@ -110,11 +108,6 @@ And one last thing worth knowing, because it is where a lot of searches land you
 > It is the 5-minute guide to what is opening, happening and worth knowing along the 288 corridor. Get on the list and the first issue lands in your inbox.
 >
 > [**Get on the list**](https://the288localnews.beehiiv.com/subscribe)
-
-
-![Manvel Junior High School, at 7302 McCoy Road in the city.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/where-is-manvel__Alvin_ISD_Manvel_JHS_jpg.jpg)
-
-*Manvel Junior High School, at 7302 McCoy Road in the city.*
 
 ---
 

@@ -8,6 +8,8 @@
 
 > **A city that went from 9,992 residents at the 2020 Census to a 20,699 estimate five years later is not growing. It is being built.**
 
+![State Highway 288 at Manvel. The commute is the central trade-off in any decision to live here.](images/is-manvel-good-place__Texas_State_Highway_288_Manvel_Texas_16259752661_jpg.jpg)
+
 Manvel was founded in **1877** — a railroad stop on the Texas & Santa Fe line, in a county that was still mostly ranch land.[1] For more than a century it stayed small. The 2000 Census counted **3,046** people. The 2010 Census counted **5,179**.[1]
 
 Then it changed.
@@ -17,6 +19,8 @@ The **2020 Census counted 9,992** residents, and the Census Bureau's most recent
 Here is the other number, and it is the one that explains everything: **the ACS 2024 five-year release counts 14,758 residents inside the city limits**, with **4,854 households**.[2] Those two figures — 20,699 and 14,758 — are measuring different things, and the gap between them is the whole story of Manvel right now.
 
 ## II. The Limits Problem
+
+![J.B. Hensler College and Career Academy in Manvel, part of the district serving 4,900 students.](images/is-manvel-good-place__Alvin_ISD_Hensler_Academy_jpg.jpg)
 
 **14,758 people live inside Manvel. Nearly 20,700 live in the wider area.** The Census Bureau's 2025 estimate covers the city plus its extra-territorial jurisdiction, and it does that because the developed land around Manvel is not actually inside the city.
 
@@ -39,6 +43,8 @@ Since 2022, the district says, the rate has come down **$0.2477 per $100**.[4]
 
 
 ## III. The Commute That Builds the City
+
+![Pomona Elementary School in Manvel, opened to serve the Hillwood community.](images/pomona-manvel__Alvin_ISD_Pomona_Elementary_School_jpg.jpg)
 
 Here is what the ACS numbers say about how Manvel actually works, and it is worth reading slowly.
 
@@ -84,21 +90,6 @@ The question worth asking is whether the tax base can keep up with the populatio
 > It is the 5-minute guide to what is opening, happening and worth knowing along the 288 corridor. Get on the list and the first issue lands in your inbox.
 >
 > [**Get on the list**](https://the288localnews.beehiiv.com/subscribe)
-
-
-![State Highway 288 at Manvel. The commute is the central trade-off in any decision to live here.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/is-manvel-good-place__Texas_State_Highway_288_Manvel_Texas_16259752661_jpg.jpg)
-
-*State Highway 288 at Manvel. The commute is the central trade-off in any decision to live here.*
-
-
-![J.B. Hensler College and Career Academy in Manvel, part of the district serving 4,900 students.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/is-manvel-good-place__Alvin_ISD_Hensler_Academy_jpg.jpg)
-
-*J.B. Hensler College and Career Academy in Manvel, part of the district serving 4,900 students.*
-
-
-![Pomona Elementary School in Manvel, opened to serve the Hillwood community.](https://markwilkinsjr.github.io/iowa-colony-ledger/images/pomona-manvel__Alvin_ISD_Pomona_Elementary_School_jpg.jpg)
-
-*Pomona Elementary School in Manvel, opened to serve the Hillwood community.*
 
 ---
 

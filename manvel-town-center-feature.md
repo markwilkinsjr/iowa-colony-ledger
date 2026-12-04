@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. The Center Bigger Than the Town's Core
 
+![Pearland Town Center, one of the anchors of the largest city on the 288.](images/is-pearland-good-place__Pearland_Town_Center_jpg.jpg)
+
 The single most striking number in this story is not a tenant. It is the land.
 
 **Manvel Town Center spans 273 acres.** The entire city of Manvel covers **27.4 square miles** — about 17,536 acres.[1] So the retail center alone takes up roughly one-sixtieth of the city's landmass, concentrated at a single intersection.
@@ -31,6 +33,8 @@ And the radius is enormous. Within five miles of the center: **more than 102,000
 That last figure is the whole strategy in one number. Manvel Town Center is not built for Manvel. It is built for the people moving into the 60 communities around it.
 
 ## II. The Two Anchors
+
+![A Brazoria County subdivision, approved through the county's own development process.](images/manvel-county__Chenango_Ranch_TX_jpg.jpg)
 
 The first anchor is already committed and is the one that changes the daily math for anyone in the area: an **H-E-B grocery store of 108,000 square feet**.[2] The release calls H-E-B the **No. 1 grocery anchor** in the trade area.[2]
 
@@ -57,7 +61,6 @@ Not everything in a leasing pipeline is open. As of the March 2025 release, thes
 - **Smoothie King**
 - **McDonald's**
 - **Teal Ridge Dental Care**
-- **Ve...** (the release was truncated in our copy; verify before naming)
 
 And these were in the works, with **nearly 70 letters of intent** submitted to the leasing team of James Namken, Kyle Knight and Emily Guenther:[2]
 
@@ -79,6 +82,8 @@ This is the part of the growth story that usually does not make the press releas
 
 ## V. The Developer Behind It
 
+![A custom barndominium near Houston, Texas — the rural-modern product now reaching the 288's edge.](images/manvel-town-center__Kainos_Steel_Barndominium_jpg.jpg)
+
 Manvel Town Center is not the first thing Weitzman has built in Houston. It is the fourth-sized of the group's Houston-area projects, and the pattern is worth recognizing.
 
 **Crossing at 288** in Pearland: a **500,000-square-foot** regional-draw center anchoring **Walmart, Best Buy, JCPenney and Old Navy**.[2]
@@ -95,11 +100,11 @@ The release says a new phase is planned to add **large-format anchors** plus add
 
 **Large-format anchors** is the phrase that should make a local shopper sit up. The first phase already has a 108,000-square-foot grocery store and a 107,135-square-foot home improvement store. A second phase with large-format anchors means the potential for a third big box — and the trade area supports it: **more than 102,000 residents in over 32,000 households within five miles**, with **60-plus master-planned communities and about 62,000 existing homes**.[2]
 
-That number keeps climbing, too. The Census Bureau's most recent estimate for Manvel is **20,699 people**, up from **9,992** at the 2020 Census.[3][12] And the housing data shows where that growth is coming from: **1,311 of Manvel's 5,283 housing units were built in 2020 or later**.[12]
+That number keeps climbing, too. The Census Bureau's most recent estimate for Manvel is **20,699 people**, up from **9,992** at the 2020 Census.[3][6] And the housing data shows where that growth is coming from: **1,311 of Manvel's 5,283 housing units were built in 2020 or later**.[6]
 
 **So the practical answer to "what is open at Manvel Town Center" is: two anchors, a fast-food row, a dentist, and a lot of pavement.** Everything else is a pipeline — 70 letters of intent, a phase two, and a trade area that is still filling with houses. That is what a retail node in a growth market looks like at this stage, and it is a reason to check the current tenant list before you drive over rather than trust a two-year-old brochure.
 
-## V. Why This Is the Template
+## VII. Why This Is the Template
 
 Manvel Town Center is the clearest example of a pattern running the length of this corridor. The retail follows the housing, and the housing follows the road.
 
@@ -123,11 +128,12 @@ It is the 5-minute guide to what is opening, happening and worth knowing along t
 
 ---
 
+
 ## Sources
 
-[1] https://en.wikipedia.org/wiki/Manvel,_Texas — Manvel, Texas — area and population series
+[1] https://en.wikipedia.org/wiki/Manvel,_Texas — Manvel, Texas — area and population
 [2] https://www.citybiz.co/article/673080/weitzmans-manvel-town-center-sees-significant-leasing-momentum-lowes-announced-as-newest-anchor-as-retailers-submit-nearly-70-lois/ — Weitzman's Manvel Town Center Sees Significant Leasing Momentum, CityBiz, March 18, 2025
 [3] https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01003,B02001,B01002,B19013,B25002,B25077,B23025,C24010,B19001,B01001&geo_ids=16000US4846500 — U.S. Census Bureau ACS 2024 5-year, Manvel, TX (via Census Reporter)
 [4] https://www.cityofmanvel.com/627/6140/2026-Tax-Rate — City of Manvel 2026 tax rate worksheet
 [5] https://www.cityofmanvel.com/209/Police — Manvel Police Department — official city page
-[12] https://en.wikipedia.org/wiki/Manvel,_Texas — Manvel, Texas — 2020 Census and 2025 Census Bureau estimate
+[6] https://en.wikipedia.org/wiki/Manvel,_Texas — Manvel, Texas — 2020 Census and 2025 Census Bureau estimate

@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. Two Grades and a Promise
 
+![Manvel High School, which opened in 2006 and now serves more than 2,230 students in grades 9-12.](images/manvel-high-school__Manvel_High_School_2013_jpg.jpg)
+
 **Manvel High School opened on August 9, 2006** with only ninth and tenth graders.[1] That is the whole origin story: Alvin ISD needed somewhere to put the western half of its enrollment, and it did not need a full four-year campus to do it.
 
 The growth was fast. By **2008** the school had **1,200 students**, and by **2009** it had **1,630**.[1] It was built to relieve pressure on Alvin High School — Manvel is Alvin ISD's **second** high school, and it exists specifically to serve the western portion of the district.[1]
@@ -30,6 +32,8 @@ In roughly two decades, a school launched as a two-grade overflow building becam
 
 ## II. What the Numbers Look Like
 
+![Jackie Doucet Caffey Junior High School in Manvel — another campus in the district's rapid expansion.](images/manvel-high-school__Alvin_ISD_Caffey_JHS_jpg.jpg)
+
 The public reporting on Manvel High is mixed, and it is worth laying out without spin.
 
 **GreatSchools rates it 7 out of 10**.[2] **PublicSchoolReview places it in the bottom 50% of all public schools in Texas** for 2026.[4] On the Texas Tribune's Schools Explorer, the campus student population is reported as **40.2% Black and 49.2% economically disadvantaged**.[5] The AP participation rate stands at **39%**, and the 12th grade enrollment is **482 students**.[6]
@@ -39,6 +43,8 @@ So: a middle-of-the-road composite rating, a large advanced-programming presence
 That combination is not an accident, and it is not a failure either. It is what happens when a campus is built on the edge of a fast-growing district — the families who moved in first were priced into the newest housing, and the district has been adding capacity ever since.
 
 ## III. The District Behind the Campus
+
+![Manvel Junior High School, at 7302 McCoy Road in the city.](images/where-is-manvel__Alvin_ISD_Manvel_JHS_jpg.jpg)
 
 The more useful question for a parent is not the letter grade but the tax rate, because that is what actually funds the campus.
 
@@ -86,7 +92,7 @@ A district in that position is not managing a school. It is running a constructi
 
 **Compare the scale directly.** Manvel High serves about 2,238 students in grades 9-12.[3] Pearland High School, in [Pearland ISD](pearland-isd.html), serves **3,386** from a single campus.[11] Those are two very different high schools in two very different districts, and the parent reading this should know which kind of school their address buys.
 
-## V. What This Means for a Family Shopping the Corridor
+## VI. What This Means for a Family Shopping the Corridor
 
 If you are moving to Manvel and comparing school districts, the honest version is this.
 

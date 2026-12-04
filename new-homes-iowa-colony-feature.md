@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. The Big Two
 
+![Meridiana Elementary School in Iowa Colony — the school built to serve the Perry Homes community.](images/new-homes-iowa-colony__Alvin_ISD_Meridiana_Elementary_School_jpg.jpg)
+
 Start with the two developments that define the current market, because they are operating at completely different scales.
 
 **[Creekhaven](canterra.html) is the big one.** The community's own site states: **over 2,100 planned homes across 955 acres**, with a convenient Highway 288 location, and it lists **seven builders** — **CastleRock Communities, Colina Homes, Coventry Homes, DRB Homes, Saratoga Homes, Smith Douglas Homes** and DRB again in the marquee.[1] Its published price range is **the high $200s to the $600s**.[1]
@@ -46,6 +48,8 @@ The 288 Local covers new communities, price moves and city decisions along the c
 
 ## II. The Full Inventory
 
+![Iowa Colony High School at 3700 Davenport Parkway, in the Alvin ISD district.](images/new-homes-iowa-colony__Alvin_ISD_Iowa_Colony_High_School_jpg.jpg)
+
 Every development below is confirmed in the City of Iowa Colony's own Planning & Zoning packet archive.[2][6]
 
 | Development | Developer / Builder | Acres | Homes | Price |
@@ -68,6 +72,8 @@ Every development below is confirmed in the City of Iowa Colony's own Planning &
 **Wynserra** sits in the Chester S. Gorbet Survey on **55.49 acres**, with lot sizes shown as **55, 60 and 70 feet** and a 1.050-acre park credit.[6]
 
 ## III. What the Census Data Confirms
+
+![Iowa Colony Junior High School, under construction in June 2024 next to the high school.](images/new-homes-iowa-colony__Alvin_ISD_Iowa_Colony_JHS_jpg.jpg)
 
 The housing-age numbers in the ACS prove which developments drove this city's growth, and the arithmetic is unusually clean.
 

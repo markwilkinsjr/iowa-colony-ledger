@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. The Simple Answer First
 
+![The Brazoria County Courthouse in Angleton — the county seat that serves Manvel, Iowa Colony and Pearland.](images/manvel-county__Brazoria_County_Courthouse_Angleton_Texas_1709221403_37.jpg)
+
 **Brazoria County.** That is the answer, and it is the correct one.
 
 Manvel is an incorporated home rule city in Brazoria County, in north-central Brazoria County, north of [Pearland](where-is-pearland.html) and south of Houston.[1] The county seat is Angleton, roughly 30 miles away.
@@ -31,6 +33,8 @@ Both of the other big cities on this corridor are in Brazoria too. **Iowa Colony
 So Manvel is the simplest of the three. It is one county, one city, one school district.
 
 ## II. Why the Question Gets Complicated Anyway
+
+![Brazoria County with Iowa Colony highlighted. Manvel sits in the northern part of the county.](images/manvel-county__Brazoria_County_IowaColony_svg.jpg)
 
 Here is the catch, and it is the entire reason this article exists.
 
@@ -70,7 +74,7 @@ If you are comparing Manvel to [Pearland ISD](pearland-isd.html) — which runs 
 
 There is a fourth layer of government on some Brazoria County land that almost nobody accounts for, and it is worth naming because it shows up on plat documents.
 
-**Brazoria County Drainage District #5** appears as an approving authority on plat records inside this area. When the City of Iowa Colony approved the Creekhaven commercial parcels, the plat documents carry the line "approved by Brazoria County Drainage District #5" — and the drainage district's own name appears in the legal description on the plat.[12]
+**Brazoria County Drainage District #5** appears as an approving authority on plat records inside this area. When the City of Iowa Colony approved the Creekhaven commercial parcels, the plat documents carry the line "approved by Brazoria County Drainage District #5" — and the drainage district's own name appears in the legal description on the plat.[10]
 
 **What a drainage district does:** it builds and maintains the channels, levees, pump stations and detention basins that move stormwater. It levies its own taxes. It charges impact fees to the development that creates the runoff. And it has its own commissioners and its own map, which is **not** the county map and **not** the city map.
 
@@ -78,9 +82,11 @@ There is a fourth layer of government on some Brazoria County land that almost n
 
 **Three maps to check before you close on any parcel in this area:** the **Brazoria County appraisal district** record for the full taxing inventory, the **city's ETJ map** if you are outside the limits, and the **school district zoning map** if you have children. The county is the one you already know. The other two are the ones that change your bill.
 
-**And the practical example from the Iowa Colony files:** the Creekhaven retail plats — north parcel **6.435 acres** and south parcel **4.707 acres** — were both approved by Drainage District #5, and the plat sets name the Texas State Highway 288, County Road 60 and Sandy Point Road as the bounding streets.[12] That is what a real parcel record looks like in this corridor: four taxing authorities, one drainage district, and a plat number.
+**And the practical example from the Iowa Colony files:** the Creekhaven retail plats — north parcel **6.435 acres** and south parcel **4.707 acres** — were both approved by Drainage District #5, and the plat sets name the Texas State Highway 288, County Road 60 and Sandy Point Road as the bounding streets.[10] That is what a real parcel record looks like in this corridor: four taxing authorities, one drainage district, and a plat number.
 
-## IV. What Actually Taxes a Manvel Address
+## V. What Actually Taxes a Manvel Address
+
+![A Brazoria County subdivision, approved through the county's own development process.](images/manvel-county__Chenango_Ranch_TX_jpg.jpg)
 
 Four taxing units hit a typical Manvel property, and they are not the same four everywhere in the area:
 
@@ -93,7 +99,7 @@ That fourth item is worth a sentence, because it is invisible on most maps. When
 
 **A parcel search through the Brazoria County appraisal district will tell you every taxing unit on that specific piece of ground.** That is the only answer that is actually correct for a specific address, and it is a one-hour job for a buyer.
 
-## V. The Short Version
+## VI. The Short Version
 
 **Manvel is in Brazoria County.** That is unambiguous, and every source agrees.
 
@@ -117,9 +123,10 @@ It is the 5-minute guide to what is opening, happening and worth knowing along t
 
 ---
 
+
 ## Sources
 
-[1] https://en.wikipedia.org/wiki/Manvel,_Texas — Manvel, Texas — county, location, area, founding, population series
+[1] https://en.wikipedia.org/wiki/Manvel,_Texas — Manvel, Texas — county, location
 [2] https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B01003,B02001,B01002,B19013,B25002,B25077,B23025,C24010,B19001,B01001&geo_ids=16000US4846500 — U.S. Census Bureau ACS 2024 5-year, Manvel, TX (via Census Reporter)
 [3] https://en.wikipedia.org/wiki/Pearland,_Texas — Pearland, Texas — three-county coverage
 [4] https://en.wikipedia.org/wiki/Manvel,_Texas — Manvel, Texas — 2025 Census Bureau estimate including ETJ
@@ -128,4 +135,4 @@ It is the 5-minute guide to what is opening, happening and worth knowing along t
 [7] https://www.alvinisd.net/ — Alvin ISD — district coverage, registrar zoning map, cumulative tax reduction
 [8] https://communityimpact.com/houston/pearland-friendswood-manvel/education/2025/09/10/alvin-isd-trustees-approve-lower-tax-rate-for-fy-2025-26/ — Alvin ISD tax rate, M&O and I&S split, average tax bill, flat budget, Community Impact
 [9] https://www.pearlandisd.org/about-us/our-district/district-history — Pearland ISD — District History
-[12] https://mccmeetings.blob.core.usgovcloudapi.net/iowacolotx-pubu/MEET-Packet-1e87a2b7.pdf — City of Iowa Colony Planning & Zoning Packet, January 7, 2025 — Creekhaven retail parcels, Brazoria County Drainage District #5
+[10] https://mccmeetings.blob.core.usgovcloudapi.net/iowacolotx-pubu/MEET-Packet-1e87a2b7.pdf — City of Iowa Colony Planning & Zoning Packet, January 7, 2025 — Creekhaven retail parcels, Brazoria County Drainage District #5

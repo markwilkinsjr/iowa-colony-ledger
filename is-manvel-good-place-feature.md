@@ -20,6 +20,8 @@ We are putting this kind of reporting in your inbox. Every development, plat, pr
 
 ## I. The Case For
 
+![State Highway 288 at Manvel. The commute is the central trade-off in any decision to live here.](images/is-manvel-good-place__Texas_State_Highway_288_Manvel_Texas_16259752661_jpg.jpg)
+
 Start with the numbers that families actually shop on.
 
 **The housing is new.** The median year built in Manvel is 1983, but that median is misleading — it describes a town with an old core and a brand-new edge. **1,311 of Manvel's 5,283 housing units were built in 2020 or later**.[1] If you are moving here, you are almost certainly looking at something built in the last five years.
@@ -33,6 +35,8 @@ Start with the numbers that families actually shop on.
 **And the shopping is arriving.** [Manvel Town Center](manvel-town-center.html) puts an **H-E-B of 108,000 square feet** and an announced **Lowe's of 107,135 square feet plus a 34,442-square-foot garden** on the SH 288 and SH 6 intersection, with more than **6,600 feet of frontage** and a plan for over a million square feet eventually.[4]
 
 ## II. The Case Against
+
+![J.B. Hensler College and Career Academy in Manvel, part of the district serving 4,900 students.](images/is-manvel-good-place__Alvin_ISD_Hensler_Academy_jpg.jpg)
 
 Now the other side, and it is not smaller.
 
@@ -51,6 +55,8 @@ The 288 Local covers new communities, price moves and city decisions along the c
 :::
 
 ## III. The Comparison That Decides It
+
+![Pearland, Texas, in the Houston–The Woodlands–Sugar Land metroplex.](images/where-is-pearland__New_Development_Pearland_Texas_16259755981_jpg.jpg)
 
 The most useful way to evaluate Manvel is not against Houston. It is against the two cities ten minutes away.
 
@@ -97,7 +103,7 @@ That is not a flaw in the data. It is a fact about the city, and it is exactly w
 
 **And the number that says the most about this city's stability is not the crime index. It is that 3,953 of 4,854 households — 81% — own their home, and the median resident has been here long enough to know which block is which.**
 
-## IV. Who Manvel Is Right For
+## V. Who Manvel Is Right For
 
 **Manvel is right for you if** you are a two-income family buying your first or second house, you want new construction without paying Iowa Colony's price, you value a settled community with high ownership and big households over big-city nightlife, and you accept a 30-to-40-minute commute for it.
 
