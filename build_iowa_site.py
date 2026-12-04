@@ -398,8 +398,8 @@ def make_page(A):
 <header class="site">
   <div class="wrap site-in">
     <a class="brand" href="#top">
-      <span class="brand-mark">IC</span>
-      <span class="brand-name">The Iowa Colony Ledger</span>
+      <span class="brand-mark">288</span>
+      <span class="brand-name">The 288 Local</span>
     </a>
     <nav class="nav">
       <a href="#story">Story</a>
@@ -488,7 +488,7 @@ def make_page(A):
 
 <footer class="foot">
   <div class="wrap">
-    <p><strong>The Iowa Colony Ledger</strong> &mdash; a sample local newsletter for Brazoria County, Texas.
+    <p><strong>The 288 Local</strong> &mdash; a sample local newsletter for Brazoria County, Texas.
     Published by Deal Making 10,000 Residual.</p>
     <p class="fine">Every statistic is sourced and dated. Census figures are ACS 2024 five-year estimates.
     Images are Creative Commons or public domain, credited in full.</p>
@@ -636,11 +636,11 @@ print("wrote hub.html")
 feed_page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Local Wire — The Iowa Colony Ledger</title>
+<title>Local Wire | The 288 Local</title>
 <link rel="stylesheet" href="styles.css"></head>
 <body><header class="site"><div class="wrap site-in">
-<a class="brand" href="index.html"><span class="brand-mark">IC</span>
-<span class="brand-name">The Iowa Colony Ledger</span></a>
+<a class="brand" href="index.html"><span class="brand-mark">288</span>
+<span class="brand-name">The 288 Local</span></a>
 <nav class="nav"><a href="index.html">&larr; Back to the story</a></nav>
 </div></header>
 <main><section class="feature"><div class="wrap">
