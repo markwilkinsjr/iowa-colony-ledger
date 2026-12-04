@@ -10,6 +10,14 @@
 
 ---
 
+:::cta
+**Get The 288 Local — free, twice a week.**
+We are putting this kind of reporting in your inbox. Every development, plat, price and opening along the 288 corridor — Iowa Colony, Manvel, Pearland — in a 5-minute read.
+[Subscribe free](https://the288localnews.beehiiv.com/subscribe)
+:::
+
+---
+
 ## I. 380 Acres on County Road 57
 
 It started as a press release.
@@ -61,6 +69,12 @@ And another, describing what the buyer is actually paying for:
 
 That is the business model in a paragraph. The amenity center is the product. The house is the delivery vehicle.
 
+:::cta
+**Know what is opening before your neighbors do.**
+The 288 Local covers new communities, price moves and city decisions along the corridor. Free, twice a week, no spam.
+[Subscribe free](https://the288localnews.beehiiv.com/subscribe)
+:::
+
 ## IV. The Lazy River Problem
 
 Here is where Canterra Creek stops looking like a subdivision and starts looking like a small city with a marketing department.
@@ -103,6 +117,14 @@ Which raises the question that sits underneath every master-planned community in
 The honest answer from the master plan board is that the plan outlives the people who draw it. The bayou will still be there. The school site is already reserved. The lazy river is already built.
 
 **That is the real texture of modern Iowa Colony: not a city that grew once, but a city that keeps being redrawn — sometimes by its own planning commission, and sometimes by a Florida investment firm with 16,000 more lots to place.**
+
+---
+
+:::cta
+**The 288 Local is launching soon.**
+It is the 5-minute guide to what is opening, happening and worth knowing along the 288 corridor. Get on the list and the first issue lands in your inbox.
+[Get on the list](https://the288localnews.beehiiv.com/subscribe)
+:::
 
 ---
 

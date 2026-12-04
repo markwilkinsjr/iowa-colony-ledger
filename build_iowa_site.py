@@ -69,6 +69,31 @@ def build_blocks(text):
             i += 1
             continue
 
+        # newsletter call-to-action block:  :::cta  ...  :::
+        if s.lower().startswith(":::cta"):
+            i += 1
+            cta = []
+            while i < len(lines) and lines[i].strip().lower() != ":::":
+                if lines[i].strip():
+                    cta.append(lines[i].strip())
+                i += 1
+            i += 1
+            head = ""
+            rest = cta
+            if cta and re.match(r"^\*\*(.+?)\*\*$", cta[0]):
+                head = cta[0][2:-2]
+                rest = cta[1:]
+            body_html = "<br>".join(inline(x) for x in rest)
+            out.append(
+                '<div class="cta">'
+                f'<p class="cta-h">{inline(head)}</p>' if head else ""
+            )
+            out[-1] = ('<div class="cta">'
+                       + (f'<p class="cta-h">{inline(head)}</p>' if head else "")
+                       + f'<p class="cta-b">{body_html}</p>'
+                       + '</div>')
+            continue
+
         # horizontal rule
         if re.fullmatch(r"-{3,}|_{3,}|\*{3,}", s):
             out.append('<hr class="rule">')
@@ -240,6 +265,7 @@ def make_page(A):
       <a href="#data">By the Numbers</a>
       <a href="#sources">Sources</a>
       <a href="canterra.html">Canterra Creek</a>
+      <a class="sub-btn" href="https://the288localnews.beehiiv.com/subscribe" target="_blank" rel="noopener">Subscribe free</a>
     </nav>
     <button class="theme-toggle" id="tt" aria-label="Toggle light and dark">◐</button>
   </div>
@@ -298,6 +324,17 @@ def make_page(A):
 </section>
 
 </main>
+
+<section class="cta-band">
+  <div class="wrap cta-band-in">
+    <div class="cta-band-t">
+      <p class="cta-band-k">The 288 Local</p>
+      <h2 class="cta-band-h">The 5-minute guide to the 288 corridor.</h2>
+      <p class="cta-band-s">Free, twice a week. Iowa Colony, Manvel and Pearland &mdash; what is opening, happening and worth knowing.</p>
+    </div>
+    <a class="cta-band-btn" href="https://the288localnews.beehiiv.com/subscribe" target="_blank" rel="noopener">Get on the list</a>
+  </div>
+</section>
 
 <footer class="foot">
   <div class="wrap">
