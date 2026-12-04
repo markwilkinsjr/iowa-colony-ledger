@@ -1,0 +1,49 @@
+{
+ "generated": "2026-12-03T21:48:14.122446+00:00",
+ "feeds": [
+  {
+   "feed": "Reporter News \u2014 Brazoria County",
+   "url": "https://myreporternews.com/category/brazoria-county/feed/",
+   "status": 200,
+   "items": 10,
+   "ok": true
+  },
+  {
+   "feed": "Reporter News \u2014 Main",
+   "url": "https://myreporternews.com/feed/",
+   "status": 200,
+   "items": 10,
+   "ok": true
+  },
+  {
+   "feed": "Reporter News \u2014 Pearland",
+   "url": "https://myreporternews.com/category/pearland/feed/",
+   "status": 200,
+   "items": 10,
+   "ok": true
+  },
+  {
+   "feed": "Reporter News \u2014 Alvin",
+   "url": "https://myreporternews.com/category/alvin/feed/",
+   "status": 200,
+   "items": 10,
+   "ok": true
+  },
+  {
+   "feed": "Reporter News \u2014 Manvel",
+   "url": "https://myreporternews.com/category/manvel/feed/",
+   "status": 200,
+   "items": 10,
+   "ok": true
+  },
+  {
+   "feed": "Houston Public Media",
+   "url": "https://www.houstonpublicmedia.org/feed/",
+   "status": 200,
+   "items": 40,
+   "ok": true
+  }
+ ],
+ "items": 80,
+ "local": 40
+}
